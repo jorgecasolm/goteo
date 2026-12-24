@@ -1,0 +1,918 @@
+{
+ "paracetamol": [
+  [
+   "75594",
+   "PARACETAMOL B.BRAUN 10 mg/ml SOLUCION PARA PERFUSION EFG",
+   "B. Braun Melsungen Ag",
+   false
+  ],
+  [
+   "68474",
+   "PARACETAMOL ALTAN 10 MG/ML, SOLUCION PARA PERFUSION",
+   "Altan Pharmaceuticals Sa",
+   false
+  ],
+  [
+   "91361",
+   "PARACETAMOL FRESENIUS 10 MG/ML SOLUCION PARA PERFUSION EFG",
+   "Fresenius Kabi España, S.A.U.",
+   false
+  ],
+  [
+   "74477",
+   "PARACETAMOL KABI 10 mg/ml SOLUCION PARA PERFUSION EFG",
+   "Fresenius Kabi España, S.A.U.",
+   false
+  ],
+  [
+   "71530",
+   "PARACETAMOL NORMON 10 mg/ml SOLUCION PARA PERFUSION EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "88987",
+   "SUPOFEN 10 MG/ML SOLUCION PARA PERFUSION EFG",
+   "Laboratorios Basi Industria Farmaceutica S.A.",
+   false
+  ]
+ ],
+ "ketorolaco": [
+  [
+   "70102",
+   "KETOROLACO TROMETAMOL NORMON 30 mg/ml SOLUCION INYECTABLE EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "58976",
+   "TORADOL 30 mg/1 ml SOLUCION INYECTABLE",
+   "Atnahs Pharma Netherlands Bv.",
+   false
+  ]
+ ],
+ "diazepam": [
+  [
+   "89559",
+   "DIAZEPAM BASI 5 MG/ML SOLUCIÓN INYECTABLE EFG",
+   "Laboratorios Basi Industria Farmaceutica S.A.",
+   false
+  ],
+  [
+   "39943",
+   "VALIUM 5 MG/ML SOLUCION INYECTABLE",
+   "Atnahs Pharma Netherlands Bv.",
+   false
+  ]
+ ],
+ "digoxina": [
+  [
+   "34753",
+   "DIGOXINA KERN PHARMA 0,25 mg/ml SOLUCION INYECTABLE",
+   "Kern Pharma S.L.",
+   false
+  ]
+ ],
+ "manitol": [
+  [
+   "69695",
+   "HIDROFUNDIN FISIOLOGICO SOLUCION PARA PERFUSION",
+   "B Braun Medical S.A.",
+   false
+  ],
+  [
+   "69694",
+   "HIDROFUNDIN GLUCOSADO SOLUCION PARA PERFUSION",
+   "B Braun Medical S.A.",
+   false
+  ],
+  [
+   "43560",
+   "OSMOFUNDINA CONCENTRADA 20% SOLUCIÓN PARA PERFUSION",
+   "B Braun Medical S.A.",
+   false
+  ],
+  [
+   "43559",
+   "OSMOFUNDINA 10% SOLUCIÓN PARA PERFUSION",
+   "B Braun Medical S.A.",
+   false
+  ],
+  [
+   "42568",
+   "MANITOL MEIN 10% solución para perfusión",
+   "Fresenius Kabi España, S.A.U.",
+   true
+  ],
+  [
+   "42569",
+   "MANITOL MEIN 20% solución para perfusión",
+   "Fresenius Kabi España, S.A.U.",
+   true
+  ]
+ ],
+ "albumina": [
+  [
+   "79048",
+   "ALBUMINA HUMANA CSL BEHRING 200 G/L SOLUCION PARA PERFUSION",
+   "Csl Behring Gmbh",
+   true
+  ],
+  [
+   "70739",
+   "ALBUNORM 20%, 200 g/l SOLUCION PARA PERFUSION",
+   "Octapharma S.A.",
+   false
+  ],
+  [
+   "70738",
+   "ALBUNORM 5%, 50 g/l SOLUCION PARA PERFUSION",
+   "Octapharma S.A.",
+   false
+  ],
+  [
+   "84249",
+   "ALBUPLAN 200 G/L SOLUCION PARA PERFUSION",
+   "Instituto Grifols S.A.",
+   false
+  ],
+  [
+   "71692",
+   "ALBUREX 50 g/L SOLUCION PARA PERFUSION",
+   "Csl Behring Gmbh",
+   false
+  ],
+  [
+   "46162",
+   "ALBUTEIN 200 G/L SOLUCIÓN PARA PERFUSIÓN",
+   "Instituto Grifols S.A.",
+   false
+  ],
+  [
+   "46964",
+   "ALBUTEIN 50 G/L SOLUCIÓN PARA PERFUSIÓN",
+   "Instituto Grifols S.A.",
+   false
+  ],
+  [
+   "85239",
+   "MACROAGREGADOS DE ALBUMINA HUMANA CURIUM 2 MG EQUIPO DE REACTIVOS PARA PREPARACION RADIOFARMACEUTICA",
+   "Cis Bio International",
+   false
+  ],
+  [
+   "89285",
+   "MACROAGREGADOS DE ALBÚMINA HUMANA MEDI-RADIOPHARMA 2,5 MG EQUIPO DE REACTIVOS PARA PREPARACIÓN RADIOFARMACÉUTICA",
+   "Medi-Radiopharma Kft.",
+   false
+  ],
+  [
+   "76905",
+   "NANOCOLOIDES DE ALBUMINA RADIOPHARMACY 500 MICROGRAMOS EQUIPO DE REACTIVOS PARA PREPARACION RADIOFARMACEUTICA",
+   "Radiopharmacy Laboratorium Kft.",
+   false
+  ],
+  [
+   "61499",
+   "PLASBUMIN 20% solución para perfusión",
+   "Grifols Deutschland Gmbh",
+   false
+  ],
+  [
+   "71694",
+   "ALBUREX 200 g/L SOLUCION PARA PERFUSION",
+   "Csl Behring Gmbh",
+   false
+  ]
+ ],
+ "pantoprazol": [
+  [
+   "62023",
+   "ANAGASTRA 40 mg POLVO PARA SOLUCION INYECTABLE",
+   "Takeda Gmbh",
+   false
+  ],
+  [
+   "83159",
+   "PANTOPRAZOL AUROVITAS 40 MG POLVO PARA SOLUCION INYECTABLE EFG",
+   "Eugia Pharma (Malta) Limited",
+   false
+  ],
+  [
+   "84014",
+   "PANTOPRAZOL HIKMA 40 MG POLVO PARA SOLUCION INYECTABLE EFG",
+   "Hikma Farmaceutica (Portugal) S.A.",
+   false
+  ],
+  [
+   "85854",
+   "PANTOPRAZOL NORMOGEN 40 MG POLVO PARA SOLUCION INYECTABLE EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "69698",
+   "PANTOPRAZOL NORMON 40 mg POLVO PARA SOLUCION INYECTABLE EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "85793",
+   "PANTOPRAZOL TARBIS 40 MG POLVO PARA SOLUCION INYECTABLE EFG",
+   "Tarbis Farma S.L.",
+   false
+  ]
+ ],
+ "ondansetron": [
+  [
+   "59071",
+   "ZOFRAN 4 mg SOLUCION INYECTABLE",
+   "Bexal Farmaceutica S.A.",
+   true
+  ],
+  [
+   "72117",
+   "ONDANSETRON ACCORD 2 mg/ml SOLUCION INYECTABLE EFG",
+   "Accord Healthcare S.L.U.",
+   false
+  ],
+  [
+   "81830",
+   "ONDANSETRON B. BRAUN 0,08 MG/ML SOLUCION PARA PERFUSION",
+   "B. Braun Melsungen Ag",
+   false
+  ],
+  [
+   "81829",
+   "ONDANSETRON B. BRAUN 0,16 MG/ML SOLUCION PARA PERFUSION",
+   "B. Braun Melsungen Ag",
+   false
+  ],
+  [
+   "68195",
+   "ONDANSETRON FRESENIUS KABI 2 mg/ml SOLUCION INYECTABLE EFG",
+   "Fresenius Kabi España, S.A.U.",
+   false
+  ],
+  [
+   "89765",
+   "ONDANSETRON HIKMA 4 MG/2 ML SOLUCION INYECTABLE EFG",
+   "Hikma Farmaceutica (Portugal) S.A.",
+   false
+  ],
+  [
+   "89766",
+   "ONDANSETRON HIKMA 8 MG/4 ML SOLUCION INYECTABLE EFG",
+   "Hikma Farmaceutica (Portugal) S.A.",
+   false
+  ],
+  [
+   "87731",
+   "ONDANSETRON KABI 0,16 MG/ML SOLUCION PARA PERFUSION",
+   "Fresenius Kabi España, S.A.U.",
+   false
+  ],
+  [
+   "69380",
+   "ONDANSETRON NORMON 4mg/2 ml SOLUCION INYECTABLE EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "69381",
+   "ONDANSETRON NORMON 8mg/4 ml SOLUCION INYECTABLE EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "68424",
+   "ONDANSETRÓN SERRACLINICS 2 MG/ML SOLUCIÓN INYECTABLE EFG",
+   "Laboratorios Serra Pamies S.A.U.",
+   true
+  ]
+ ],
+ "metoclopramida": [
+  [
+   "89715",
+   "METOCLOPRAMIDA BASI 5 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Laboratorios Basi Industria Farmaceutica S.A.",
+   true
+  ],
+  [
+   "78556",
+   "METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG",
+   "Kern Pharma S.L.",
+   true
+  ],
+  [
+   "40256",
+   "PRIMPERAN 10 mg /2 ml SOLUCION INYECTABLE",
+   "Vi.Rel Pharma S.R.L.",
+   false
+  ]
+ ],
+ "esomeprazol": [
+  [
+   "66038",
+   "NEXIUM 40 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+   "Grünenthal Pharma S.A.",
+   false
+  ],
+  [
+   "80321",
+   "ESOMEPRAZOL DEMO 40 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Demo S.A. Pharmaceutical Industry",
+   false
+  ],
+  [
+   "76898",
+   "ESOMEPRAZOL NORMON 40 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ]
+ ],
+ "dexametasona": [
+  [
+   "86438",
+   "DEXAMETASONA KALCEKS 4 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Kalceks As",
+   false
+  ],
+  [
+   "67455",
+   "DEXAMETASONA KERN PHARMA 4 mg/ml SOLUCION INYECTABLE EFG",
+   "Kern Pharma S.L.",
+   false
+  ],
+  [
+   "85636",
+   "DEXAMETASONA KERN PHARMA 7,2 MG SOLUCION INYECTABLE",
+   "Kern Pharma S.L.",
+   false
+  ],
+  [
+   "88798",
+   "DEXAMETASONA MEDOCHEMIE 4 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Medochemie Limited",
+   false
+  ],
+  [
+   "36225",
+   "FORTECORTIN 4 mg/ml SOLUCION INYECTABLE",
+   "Laboratorios Ern S.A.",
+   false
+  ],
+  [
+   "57036",
+   "FORTECORTIN 40 mg/5ml SOLUCIÓN INYECTABLE",
+   "Laboratorios Ern S.A.",
+   false
+  ]
+ ],
+ "hidrocortisona": [
+  [
+   "52105",
+   "ACTOCORTINA 373 mg POLVO PARA SOLUCIÓN INYECTABLE",
+   "Cheplapharm Arzneimittel Gmbh",
+   false
+  ],
+  [
+   "90505",
+   "HIDROCORTISONA NORMON 100 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "28824",
+   "ACTOCORTINA 75 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE",
+   "Cheplapharm Arzneimittel Gmbh",
+   false
+  ],
+  [
+   "86292",
+   "HIDROCORTISONA LORIEN 100 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Laboratorios Lorien S.L.",
+   false
+  ],
+  [
+   "88465",
+   "HIDROCORTISONA PHARMIS 100 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PERFUSIÓN EFG",
+   "Pharmis Biofarmaceutica Lda.",
+   false
+  ]
+ ],
+ "metilprednisolona": [
+  [
+   "71864",
+   "METILPREDNISOLONA NORMON 20 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "71866",
+   "METILPREDNISOLONA NORMON 40 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "53203",
+   "SOLU-MODERIN 1 G POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE",
+   "Pfizer S.L.",
+   false
+  ],
+  [
+   "49768",
+   "SOLU-MODERIN 125 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE",
+   "Pfizer S.L.",
+   true
+  ],
+  [
+   "53202",
+   "SOLU-MODERIN 500 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE",
+   "Pfizer S.L.",
+   false
+  ],
+  [
+   "34022",
+   "URBASON 20 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE",
+   "Fidia Farmaceutici S.P.A.",
+   false
+  ],
+  [
+   "50537",
+   "URBASON 250 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE O PARA PERFUSION",
+   "Fidia Farmaceutici S.P.A.",
+   true
+  ],
+  [
+   "34023",
+   "URBASON 40 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE",
+   "Fidia Farmaceutici S.P.A.",
+   false
+  ],
+  [
+   "34021",
+   "URBASON 8 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE",
+   "Fidia Farmaceutici S.P.A.",
+   false
+  ]
+ ],
+ "octreotida": [
+  [
+   "69524",
+   "OCTREOTIDA GP-PHARM 0,1 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Gp Pharm S.A.",
+   false
+  ],
+  [
+   "69526",
+   "OCTREOTIDA GP-PHARM 0,5 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Gp Pharm S.A.",
+   false
+  ],
+  [
+   "69525",
+   "OCTREOTIDA GP-PHARM 1 mg /5 ml (0,2 mg/ml) SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Gp Pharm S.A.",
+   false
+  ],
+  [
+   "59559",
+   "SANDOSTATIN 100 microgramos/ml SOLUCION INYECTABLE Y PARA PERFUSION",
+   "Novartis Farmaceutica S.A.",
+   false
+  ],
+  [
+   "59561",
+   "SANDOSTATIN 50 microgramos/ml SOLUCION INYECTABLE Y PARA PERFUSION",
+   "Novartis Farmaceutica S.A.",
+   false
+  ],
+  [
+   "74584",
+   "OCTREOTIDA SUN 100 MICROGRAMOS/ML SOLUCION INYECTABLE EFG",
+   "Sun Pharmaceutical Industries (Europe) B.V.",
+   false
+  ],
+  [
+   "80718",
+   "TEKTROTYD 16 MICROGRAMOS EQUIPO DE REACTIVOS PARA PREPARACION RADIOFARMACEUTICA",
+   "Rotop Pharmaka Gmbh",
+   false
+  ]
+ ],
+ "fenitoina": [
+  [
+   "65372",
+   "FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE",
+   "Altan Pharmaceuticals S.A.",
+   false
+  ],
+  [
+   "56245",
+   "FENITOINA RUBIO 50 MG/ML SOLUCIÓN INYECTABLE",
+   "Laboratorios Rubio S.A.",
+   false
+  ]
+ ],
+ "levetiracetam": [
+  [
+   "100146033",
+   "KEPPRA 100 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "Ucb Pharma",
+   false
+  ],
+  [
+   "76325",
+   "LEVETIRACETAM ALTAN 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "Altan Pharmaceuticals S.A.",
+   false
+  ],
+  [
+   "81586",
+   "LEVETIRACETAM AUROVITAS 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "Eugia Pharma (Malta) Limited",
+   false
+  ],
+  [
+   "80979",
+   "LEVETIRACETAM HIKMA 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "Hikma Farmaceutica (Portugal) S.A.",
+   false
+  ],
+  [
+   "77759",
+   "LEVETIRACETAM KERN PHARMA 100 MG/ML CONCENTRADO SOLUCION PARA PERFUSION EFG",
+   "Kern Pharma S.L.",
+   true
+  ],
+  [
+   "76285",
+   "LEVETIRACETAM NORMON 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "78756",
+   "LEVETIRACETAM NORMON 5 MG/ML SOLUCION PARA PERFUSION",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "11741001",
+   "LEVETIRACETAM SUN 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "Sun Pharmaceutical Industries (Europe) B.V.",
+   false
+  ],
+  [
+   "85772",
+   "LEVETIRACETAM TARBIS 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "Tarbis Farma S.L.",
+   false
+  ],
+  [
+   "83843",
+   "LEVETIRACETAM ZENTIVA 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+   "Zentiva K.S.",
+   true
+  ]
+ ],
+ "fenobarbital": [
+  [
+   "3905",
+   "LUMINAL 200 MG/ML SOLUCIÓN INYECTABLE",
+   "Kern Pharma S.L.",
+   false
+  ]
+ ],
+ "lacosamida": [
+  [
+   "1231732001",
+   "LACOSAMIDA ADROIQ 10 MG/ML SOLUCION PARA PERFUSION",
+   "Extrovis Eu Kft.",
+   true
+  ],
+  [
+   "89465",
+   "LACOSAMIDA DR REDDYS 10 MG/ML SOLUCION PARA PERFUSION EFG",
+   "Reddy Pharma Iberia S.A.",
+   false
+  ],
+  [
+   "89083",
+   "LACOSAMIDA VIVANTA 10 MG/ML SOLUCIÓN PARA PERFUSIÓN EFG",
+   "Vivanta Generics S.R.O.",
+   false
+  ],
+  [
+   "1171230026",
+   "LACOSAMIDA ACCORD 10 MG/ML SOLUCION PARA PERFUSION EFG",
+   "Accord Healthcare S.L.U.",
+   true
+  ],
+  [
+   "88055",
+   "LACOSAMIDA FRESENIUS KABI 10 MG/ML SOLUCION PARA PERFUSION EFG",
+   "Fresenius Kabi España, S.A.U.",
+   false
+  ],
+  [
+   "88410",
+   "LACOSAMIDA TARBIS FARMA 10 MG/ML SOLUCION PARA PERFUSION EFG",
+   "Tarbis Farma S.L.",
+   false
+  ],
+  [
+   "08470016",
+   "VIMPAT 10 mg/ml SOLUCION PARA PERFUSION",
+   "Ucb Pharma",
+   false
+  ]
+ ],
+ "tranexamico": [
+  [
+   "90522",
+   "ACIDO TRANEXAMICO VIATRIS 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Viatris Healthcare Limited",
+   false
+  ],
+  [
+   "53939",
+   "AMCHAFIBRIN 500 mg SOLUCION INYECTABLE",
+   "Viatris Healthcare Limited",
+   true
+  ],
+  [
+   "86353",
+   "MEDSAMIC 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Medochemie Limited",
+   true
+  ]
+ ],
+ "vitaminak": [
+  [
+   "27262",
+   "KONAKION 10 mg/ml SOLUCION ORAL/SOLUCION INYECTABLE",
+   "Cheplapharm Arzneimittel Gmbh",
+   false
+  ],
+  [
+   "21610",
+   "KONAKION 2 mg/0,2 ml PEDIATRICO SOLUCION ORAL/SOLUCION INYECTABLE",
+   "Cheplapharm Arzneimittel Gmbh",
+   false
+  ],
+  [
+   "83664",
+   "VIANT POLVO PARA SOLUCION PARA PERFUSION",
+   "B. Braun Melsungen Ag",
+   false
+  ],
+  [
+   "61020",
+   "VITALIPID ADULTOS",
+   "Fresenius Kabi España, S.A.U.",
+   false
+  ],
+  [
+   "61021",
+   "VITALIPID INFANTIL",
+   "Fresenius Kabi España, S.A.U.",
+   false
+  ],
+  [
+   "8776078",
+   "KONAKION 10 mg/ml SOLUCION ORAL/SOLUCION INYECTABLE",
+   "Cheplapharm Arzneimittel Gmbh",
+   false
+  ]
+ ],
+ "protamina": [
+  [
+   "86529",
+   "PROTAMINA SULFATO LEO PHARMA 1.400 UI ANTI-HEPARINA (10MG)/ML SOLUCION INYECTABLE Y PARA PERFUSION",
+   "Leo Pharma A/S",
+   false
+  ]
+ ],
+ "acetilcisteina": [
+  [
+   "41474",
+   "FLUMIL 100 MG/ML SOLUCION INYECTABLE",
+   "Zambon S.A.U.",
+   false
+  ],
+  [
+   "58931",
+   "HIDONAC ANTIDOTO 200 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+   "Zambon S.A.U.",
+   false
+  ],
+  [
+   "90038",
+   "ACETILCISTEINA KERN PHARMA 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Kern Pharma S.L.",
+   false
+  ],
+  [
+   "78892",
+   "AMINOPLASMAL B.BRAUN 15% SOLUCION PARA PERFUSION",
+   "B. Braun Melsungen Ag",
+   false
+  ],
+  [
+   "59755",
+   "AMINOPLASMAL HEPA SOLUCION PARA PERFUSION",
+   "B Braun Medical S.A.",
+   false
+  ],
+  [
+   "78871",
+   "AMINOPLASMAL PAED 10% SOLUCION PARA PERFUSION",
+   "B. Braun Melsungen Ag",
+   false
+  ],
+  [
+   "59964",
+   "AMINOPLASMAL PO 12,5% SOLUCION PARA PERFUSION",
+   "B Braun Medical S.A.",
+   true
+  ],
+  [
+   "59628",
+   "AMINOVEN INFANT 10% SOLUCION PARA PERFUSION",
+   "Fresenius Kabi España, S.A.U.",
+   true
+  ],
+  [
+   "59737",
+   "ISOPLASMAL G SOLUCION PARA PERFUSION",
+   "B Braun Medical S.A.",
+   false
+  ],
+  [
+   "67038",
+   "NEPHROTECT SOLUCION PARA PERFUSION",
+   "Fresenius Kabi Deutschland Gmbh",
+   false
+  ],
+  [
+   "2274-2009-01IP",
+   "FLUMIL 100 MG/ML SOLUCION INYECTABLE",
+   "Zambon S.P.A.",
+   false
+  ]
+ ],
+ "sugammadex": [
+  [
+   "08466001",
+   "BRIDION 100 MG/ML SOLUCION INYECTABLE",
+   "Merck Sharp & Dohme B.V.",
+   false
+  ],
+  [
+   "08466002",
+   "BRIDION 100 MG/ML SOLUCION INYECTABLE",
+   "Merck Sharp & Dohme B.V.",
+   false
+  ],
+  [
+   "88555",
+   "SUGAMMADEX ASPEN 100 MG/ML SOLUCIÓN INYECTABLE EFG",
+   "Aspen Pharma Trading Limited",
+   false
+  ],
+  [
+   "86798",
+   "SUGAMMADEX AVALON 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Avalon Laboratorios S.L.",
+   false
+  ],
+  [
+   "88850",
+   "SUGAMMADEX GLENMARK 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Glenmark Arzneimittel Gmbh",
+   false
+  ],
+  [
+   "88606",
+   "SUGAMMADEX NORMON 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Laboratorios Normon S.A.",
+   false
+  ],
+  [
+   "88607",
+   "SUGAMMADEX STADA 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Laboratorio Stada S.L.",
+   false
+  ],
+  [
+   "88993",
+   "SUGAMMADEX VIVANTA 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Vivanta Generics S.R.O.",
+   false
+  ],
+  [
+   "86580",
+   "SUGAMMADEX ACCORD 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Accord Healthcare S.L.U.",
+   false
+  ],
+  [
+   "1221708001",
+   "SUGAMMADEX AMOMED 100 MG/ML DE SOLUCION INYECTABLE",
+   "Aop Orphan Pharmaceuticals Gmbh",
+   false
+  ],
+  [
+   "88319",
+   "SUGAMMADEX CIPLA 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Cipla Europe",
+   false
+  ],
+  [
+   "86215",
+   "SUGAMMADEX DR. REDDYS 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Reddy Pharma Iberia S.A.",
+   false
+  ],
+  [
+   "1221663001",
+   "SUGAMMADEX FRESENIUS KABI 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Fresenius Kabi Deutschland Gmbh",
+   false
+  ],
+  [
+   "88425",
+   "SUGAMMADEX QILU 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Qilu Pharma Spain S.L.",
+   false
+  ],
+  [
+   "88153",
+   "SUGAMMADEX TARBIS 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Tarbis Farma S.L.",
+   false
+  ],
+  [
+   "86778",
+   "SUGAMMADEX TEVA 100 MG/ML SOLUCION INYECTABLE EFG",
+   "Teva B.V.",
+   false
+  ]
+ ],
+ "hidroxocobalamina": [
+  [
+   "07420002",
+   "CYANOKIT 5 g POLVO PARA SOLUCION PARA PERFUSION",
+   "Serb Sa",
+   true
+  ]
+ ],
+ "oxitocina": [
+  [
+   "83282",
+   "OXITOCINA GRINDEKS 10 UI/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+   "Grindeks As",
+   true
+  ],
+  [
+   "39393",
+   "SYNTOCINON 10UI/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN",
+   "Alfasigma S.P.A.",
+   false
+  ]
+ ],
+ "tiamina": [
+  [
+   "60022",
+   "CERNEVIT POLVO PARA SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN",
+   "Baxter S.L.",
+   false
+  ],
+  [
+   "17464",
+   "BENERVA 100 MG/ML SOLUCION INYECTABLE",
+   "Teofarma S.R.L.",
+   false
+  ],
+  [
+   "82702",
+   "NATROVIT POLVO PARA SOLUCION PARA PERFUSION EFG",
+   "Noridem Enterprises Limited",
+   false
+  ],
+  [
+   "61228",
+   "SOLUVIT LIOFILIZADO PARA SOLUCION PARA PERFUSION",
+   "Fresenius Kabi España, S.A.U.",
+   true
+  ],
+  [
+   "83664",
+   "VIANT POLVO PARA SOLUCION PARA PERFUSION",
+   "B. Braun Melsungen Ag",
+   false
+  ]
+ ]
+}

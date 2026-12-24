@@ -1,6 +1,6 @@
 # Goteo
 
-Guía de bolsillo, sin conexión, para preparar y administrar medicación intravenosa crítica en urgencias y UCI.
+Guía de bolsillo, sin conexión, para preparar y administrar medicación intravenosa en urgencias y UCI.
 
 **App:** https://jorgecasolm.github.io/goteo/
 

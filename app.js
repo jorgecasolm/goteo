@@ -23,7 +23,7 @@ const etiqueta = f => `<li><a class="etq ${f.color}${f.antag ? ' antag' : ''}" h
 function resultados() {
   const t = llano(q.trim());
   const ok = F.filter(f => !t || llano([f.n, f.alt, f.clase].join(' ')).includes(t));
-  if (!ok.length) return `<p style="margin-top:20px"><b>«${esc(q)}» no está en la app.</b></p><p class="soft">Esta versión tiene ${F.length} fármacos críticos. Para cualquier otro, consulta la ficha técnica en CIMA o llama a farmacia.</p>`;
+  if (!ok.length) return `<p style="margin-top:20px"><b>«${esc(q)}» no está en la app.</b></p><p class="soft">Esta versión tiene ${F.length} fármacos. Para cualquier otro, consulta la ficha técnica en CIMA o llama a farmacia.</p>`;
   return D.grupos.map(g => { const l = ok.filter(f => f.g === g.id); return l.length ? `<h2>${esc(g.n)}</h2><ul class="lista">${l.map(etiqueta).join('')}</ul>` : ''; }).join('');
 }
 function lista() {
@@ -83,7 +83,8 @@ const VER = {no: ['✕', 'Incompatibles'], si: ['✓', 'Compatibles en Y'], duda
 const clave = (a, b) => [a, b].sort().join('|');
 const PARES = Object.fromEntries(D.pares.map(p => [clave(p.a, p.b), p]));
 /* los fármacos de vía exclusiva (y.solo) son incompatibles con cualquiera */
-const par = (a, b) => { const s = [a, b].map(i => porId[i]).find(f => f.y?.solo); return s ? {a, b, v: 'no', solo: s, d: `${s.n} necesita una vía exclusiva. ${s.y.t}`, s: `${s.fuente.nom} (reg. ${s.fuente.reg}), FT ${s.y.ft}`} : PARES[clave(a, b)]; };
+const citaY = f => { const o = (f.fuente.otras || []).find(o => f.y.ft.startsWith(o.k)); return `${(o || f.fuente).nom} (reg. ${(o || f.fuente).reg}), FT ${o ? f.y.ft.slice(o.k.length).trim() : f.y.ft}`; };
+const par = (a, b) => { const s = [a, b].map(i => porId[i]).find(f => f.y?.solo); return s ? {a, b, v: 'no', solo: s, d: `${s.n} necesita una vía exclusiva. ${s.y.t}`, s: citaY(s)} : PARES[clave(a, b)]; };
 function resY() {
   if (!ya && !yb) return `<div class="res"><p>Elige los dos fármacos que quieres pasar por la misma vía.</p></div>`;
   if (ya && yb) {

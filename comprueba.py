@@ -105,6 +105,18 @@ filas('amiodarona',0,lambda p:5*p,lambda p:p/10); filas('atropina',0,lambda d:d,
 filas('morfina',0,lambda d:d,lambda d:d/10,lambda d:d/20); filas('fentanilo',0,lambda d:d/1000,lambda d:d/50); filas('naloxona',0,lambda d:d/.4)
 filas('flumazenilo',0,lambda d:d*10); filas('potasio',0,lambda d:d*25,lambda d:d*50); filas('magnesio',0,lambda g:g/.15,lambda g:g/1.5)
 filas('bicarbonato',0,lambda p:p,lambda p:1.5*p); filas('heparina',0,lambda p:80*p,lambda p:.08*p,lambda p:.016*p,lambda p:18*p)
+filas('digoxina',0,lambda d:d/.25,lambda d:d/.25*4); filas('diazepam',0,lambda p:.15*p,lambda p:.25*p); filas('paracetamol',0,lambda p:15*p,lambda p:1.5*p,lambda p:.06*p)
+filas('ketorolaco',0,lambda d:round(d/30,2)); filas('fenitoina',0,lambda p:18*p,lambda p:.36*p,lambda p:-(-18*p//50)); filas('levetiracetam',0,lambda d:d/100,lambda d:d/500)
+filas('lacosamida',0,lambda d:d/10,lambda d:d/10*4,lambda d:d/10*2); filas('fenobarbital',0,lambda d:d/200,lambda d:d/60)
+filas('protamina',0,lambda u:u/140,lambda u:u/1400); filas('hidroxocobalamina',0,lambda p:.07*p,lambda p:2.8*p); peso('sugammadex',0,lambda p,d:p*d/100)
+filas('vitaminak',0,lambda d:d/10); filas('octreotida',0,lambda d:d/500*60,lambda d:500/d); peso('manitol',0,lambda p,d:p*d*5); filas('albumina',0,lambda g:g*5,lambda g:g*20)
+filas('esomeprazol',0,lambda d:d/.8,lambda d:80/d); filas('dexametasona',0,lambda d:d/4,lambda d:d/8); filas('oxitocina',0,lambda d:d*6)
+# acetilcisteína: con el peso medio de cada franja (45, 55… 110 kg) y la velocidad con el volumen añadido
+for a,b,w in zip(F['acetilcisteina']['tablas'][0]['r'],F['acetilcisteina']['tablas'][1]['r'],(45,55,65,75,85,95,105,110)):
+    if a[0]!=b[0]: err.append(f'acetilcisteina: franjas {a[0]} / {b[0]}')
+    for x,v,mgkg,suero,h in zip(a[1:],b[1:],(150,50,100),(200,500,1000),(1,4,16)):
+        if abs(w*mgkg/200-n(x))>1: err.append(f'acetilcisteina {a[0]}: {x} mL, sale {w*mgkg/200}')
+        if abs((suero+n(x))/h-n(v))>1: err.append(f'acetilcisteina {a[0]}: {v} mL/h, sale {(suero+n(x))/h}')
 print('ERRORES',len(err)); print(*err,sep='\n')
 print('\nCIFRAS QUE NO ESTÁN EN LA SECCIÓN CITADA (cálculos o por revisar)',len(avi))
 for a in avi: print('-',a[0],'|',a[1],'|',a[2],'|',a[3])

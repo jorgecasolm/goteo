@@ -1493,5 +1493,1060 @@
    ]
   ],
   "doc": 1612420032000
+ },
+ "75594": {
+  "d": "paracetamol",
+  "nom": "PARACETAMOL B.BRAUN 10 mg/ml SOLUCION PARA PERFUSION EFG",
+  "lab": "B. Braun Melsungen Ag",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PARACETAMOL B.BRAUN 10 mg/ml SOLUCION PARA PERFUSION EFG , 10 frascos de 100 ml",
+    true,
+    false
+   ],
+   [
+    "PARACETAMOL B.BRAUN 10 mg/ml SOLUCION PARA PERFUSION EFG , 10 frascos de 50 ml",
+    true,
+    false
+   ],
+   [
+    "PARACETAMOL B.BRAUN 10 mg/ml SOLUCION PARA PERFUSION EFG , 20 ampollas de 10 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1750718731000
+ },
+ "71530": {
+  "d": "paracetamol",
+  "nom": "PARACETAMOL NORMON 10 mg/ml SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PARACETAMOL NORMON 10 mg/ml SOLUCION PARA PERFUSION EFG , 1 bolsa de 100 ml",
+    false,
+    false
+   ],
+   [
+    "PARACETAMOL NORMON 10 mg/ml SOLUCION PARA PERFUSION EFG , 12 bolsas de 100 ml",
+    false,
+    false
+   ],
+   [
+    "PARACETAMOL NORMON 10 mg/ml SOLUCION PARA PERFUSION EFG , 50 bolsas de 100 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1742025421000
+ },
+ "70102": {
+  "d": "ketorolaco",
+  "nom": "KETOROLACO TROMETAMOL NORMON 30 mg/ml SOLUCION INYECTABLE EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "KETOROLACO TROMETAMOL NORMON 30 mg/ml SOLUCION INYECTABLE EFG, 100 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "KETOROLACO TROMETAMOL NORMON 30 mg/ml SOLUCION INYECTABLE EFG, 6 ampollas de 1 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1693262349000
+ },
+ "58976": {
+  "d": "ketorolaco",
+  "nom": "TORADOL 30 mg/1 ml SOLUCION INYECTABLE",
+  "lab": "Atnahs Pharma Netherlands Bv.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "TORADOL 30 mg/1 ml SOLUCION INYECTABLE, 100 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "TORADOL 30 mg/1 ml SOLUCION INYECTABLE, 6 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1690844506000
+ },
+ "89559": {
+  "d": "diazepam",
+  "nom": "DIAZEPAM BASI 5 MG/ML SOLUCIÓN INYECTABLE EFG",
+  "lab": "Laboratorios Basi Industria Farmaceutica S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DIAZEPAM BASI 5 MG/ML SOLUCIÓN INYECTABLE EFG, 5 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "DIAZEPAM BASI 5 MG/ML SOLUCIÓN INYECTABLE EFG, 50 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1764113058000
+ },
+ "39943": {
+  "d": "diazepam",
+  "nom": "VALIUM 5 MG/ML SOLUCION INYECTABLE",
+  "lab": "Atnahs Pharma Netherlands Bv.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "VALIUM 5 MG/ML SOLUCION INYECTABLE, 5 ampollas de 2 ml",
+    true,
+    false
+   ],
+   [
+    "VALIUM 5 MG/ML SOLUCION INYECTABLE, 50 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1764634546000
+ },
+ "34753": {
+  "d": "digoxina",
+  "nom": "DIGOXINA KERN PHARMA 0,25 mg/ml SOLUCION INYECTABLE",
+  "lab": "Kern Pharma S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DIGOXINA KERN PHARMA 0,25 mg/ml SOLUCION INYECTABLE , 5 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1792623498000
+ },
+ "42569": {
+  "d": "manitol",
+  "nom": "MANITOL MEIN 20% solución para perfusión",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "MANITOL MEIN 20% solución para perfusión, 1 frasco de 250 ml",
+    false,
+    false
+   ],
+   [
+    "MANITOL MEIN 20% solución para perfusión, 1 frasco de 500 ml",
+    false,
+    false
+   ],
+   [
+    "MANITOL MEIN 20% solución para perfusión, 12 frascos de 250 ml",
+    true,
+    true
+   ],
+   [
+    "MANITOL MEIN 20% solución para perfusión, 12 frascos de 500 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1441282646000
+ },
+ "43559": {
+  "d": "manitol",
+  "nom": "OSMOFUNDINA 10% SOLUCIÓN PARA PERFUSION",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "OSMOFUNDINA 10% SOLUCIÓN PARA PERFUSION , 1 frasco de 250 ml",
+    false,
+    false
+   ],
+   [
+    "OSMOFUNDINA 10% SOLUCIÓN PARA PERFUSION , 1 frasco de 500 ml",
+    false,
+    false
+   ],
+   [
+    "OSMOFUNDINA 10% SOLUCIÓN PARA PERFUSION 10 frascos de 500 ml",
+    true,
+    false
+   ],
+   [
+    "OSMOFUNDINA 10% SOLUCIÓN PARA PERFUSION 20 frascos de 250 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1580894333000
+ },
+ "43560": {
+  "d": "manitol",
+  "nom": "OSMOFUNDINA CONCENTRADA 20% SOLUCIÓN PARA PERFUSION",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "OSMOFUNDINA CONCENTRADA 20% SOLUCIÓN PARA PERFUSION , 1 frasco de 250 ml",
+    false,
+    false
+   ],
+   [
+    "OSMOFUNDINA CONCENTRADA 20% SOLUCIÓN PARA PERFUSION , 1 frasco de 500 ml",
+    false,
+    false
+   ],
+   [
+    "OSMOFUNDINA CONCENTRADA 20% SOLUCIÓN PARA PERFUSION , 10 frascos de 500 ml",
+    true,
+    false
+   ],
+   [
+    "OSMOFUNDINA CONCENTRADA 20% SOLUCIÓN PARA PERFUSION , 20 frascos de 250 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1781648442000
+ },
+ "46964": {
+  "d": "albumina",
+  "nom": "ALBUTEIN 50 G/L SOLUCIÓN PARA PERFUSIÓN",
+  "lab": "Instituto Grifols S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ALBUTEIN 50 G/L SOLUCIÓN PARA PERFUSIÓN , 1 frasco de 500 ml",
+    true,
+    false
+   ],
+   [
+    "ALBUTEIN 50 G/L SOLUCIÓN PARA PERFUSIÓN, 1 bolsa de 100ml",
+    false,
+    false
+   ],
+   [
+    "ALBUTEIN 50 G/L SOLUCIÓN PARA PERFUSIÓN, 1 bolsa de 250ml",
+    false,
+    false
+   ],
+   [
+    "ALBUTEIN 50 G/L SOLUCIÓN PARA PERFUSIÓN, 1 bolsa de 500ml ",
+    false,
+    false
+   ],
+   [
+    "ALBUTEIN 50 G/L SOLUCIÓN PARA PERFUSIÓN, 1 frasco de 100 ml",
+    true,
+    false
+   ],
+   [
+    "ALBUTEIN 50 G/L SOLUCIÓN PARA PERFUSIÓN, 1 frasco de 250 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1703806465000
+ },
+ "46162": {
+  "d": "albumina",
+  "nom": "ALBUTEIN 200 G/L SOLUCIÓN PARA PERFUSIÓN",
+  "lab": "Instituto Grifols S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ALBUTEIN 200 G/L SOLUCIÓN PARA PERFUSIÓN , 1 frasco de 100 ml",
+    true,
+    false
+   ],
+   [
+    "ALBUTEIN 200 G/L SOLUCIÓN PARA PERFUSIÓN, 1 bolsa de 100 ml",
+    false,
+    false
+   ],
+   [
+    "ALBUTEIN 200 G/L SOLUCIÓN PARA PERFUSIÓN, 1 bolsa de 50 ml",
+    false,
+    false
+   ],
+   [
+    "ALBUTEIN 200 G/L SOLUCIÓN PARA PERFUSIÓN, 1 frasco de 10 ml",
+    true,
+    false
+   ],
+   [
+    "ALBUTEIN 200 G/L SOLUCIÓN PARA PERFUSIÓN, 1 frasco de 50 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1703806421000
+ },
+ "70739": {
+  "d": "albumina",
+  "nom": "ALBUNORM 20%, 200 g/l SOLUCION PARA PERFUSION",
+  "lab": "Octapharma S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ALBUNORM  20%, 200 g/l SOLUCION PARA PERFUSION , 1 frasco de 100 ml",
+    true,
+    false
+   ],
+   [
+    "ALBUNORM  20%, 200 g/l SOLUCION PARA PERFUSION , 1 frasco de 50 ml",
+    true,
+    false
+   ],
+   [
+    "ALBUNORM  20%, 200 g/l SOLUCION PARA PERFUSION , 10 frascos de 100 ml",
+    false,
+    false
+   ],
+   [
+    "ALBUNORM  20%, 200 g/l SOLUCION PARA PERFUSION , 10 frascos de 50 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1587081413000
+ },
+ "69698": {
+  "d": "pantoprazol",
+  "nom": "PANTOPRAZOL NORMON 40 mg POLVO PARA SOLUCION INYECTABLE EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PANTOPRAZOL NORMON 40 mg POLVO PARA SOLUCION INYECTABLE EFG, 1 vial",
+    false,
+    false
+   ],
+   [
+    "PANTOPRAZOL NORMON 40 mg POLVO PARA SOLUCION INYECTABLE EFG, 50 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1672185711000
+ },
+ "62023": {
+  "d": "pantoprazol",
+  "nom": "ANAGASTRA 40 mg POLVO PARA SOLUCION INYECTABLE",
+  "lab": "Takeda Gmbh",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ANAGASTRA 40 mg POLVO PARA SOLUCION INYECTABLE, 1 vial",
+    true,
+    false
+   ]
+  ],
+  "doc": 1774050254000
+ },
+ "68195": {
+  "d": "ondansetron",
+  "nom": "ONDANSETRON FRESENIUS KABI 2 mg/ml SOLUCION INYECTABLE EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ONDANSETRON FRESENIUS KABI 2 mg/ml SOLUCION INYECTABLE EFG , 5 ampollas de 2 ml",
+    true,
+    false
+   ],
+   [
+    "ONDANSETRON FRESENIUS KABI 2 mg/ml SOLUCION INYECTABLE EFG , 5 ampollas de 4 ml ",
+    true,
+    false
+   ]
+  ],
+  "doc": 1651272494000
+ },
+ "69380": {
+  "d": "ondansetron",
+  "nom": "ONDANSETRON NORMON 4mg/2 ml SOLUCION INYECTABLE EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ONDANSETRON NORMON 4mg/2 ml SOLUCION INYECTABLE EFG, 5 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "ONDANSETRON NORMON 4mg/2 ml SOLUCION INYECTABLE EFG, 50 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1686869920000
+ },
+ "59071": {
+  "d": "ondansetron",
+  "nom": "ZOFRAN 4 mg SOLUCION INYECTABLE",
+  "lab": "Bexal Farmaceutica S.A.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "ZOFRAN 4 mg SOLUCION INYECTABLE , 5 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "ZOFRAN 4 mg SOLUCION INYECTABLE , 50 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "ZOFRAN 4 mg SOLUCION INYECTABLE,10 ampollas de 2 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1715639088000
+ },
+ "40256": {
+  "d": "metoclopramida",
+  "nom": "PRIMPERAN 10 mg /2 ml SOLUCION INYECTABLE",
+  "lab": "Vi.Rel Pharma S.R.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PRIMPERAN 10 mg /2 ml SOLUCION INYECTABLE , 12 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1782425256000
+ },
+ "78556": {
+  "d": "metoclopramida",
+  "nom": "METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG",
+  "lab": "Kern Pharma S.L.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG, 12 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG, 6 ampollas de 2 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1785968708000
+ },
+ "76898": {
+  "d": "esomeprazol",
+  "nom": "ESOMEPRAZOL NORMON 40 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ESOMEPRAZOL NORMON 40 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 vial",
+    false,
+    false
+   ],
+   [
+    "ESOMEPRAZOL NORMON 40 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 50 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1770941914000
+ },
+ "57036": {
+  "d": "dexametasona",
+  "nom": "FORTECORTIN 40 mg/5ml SOLUCIÓN INYECTABLE",
+  "lab": "Laboratorios Ern S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FORTECORTIN 40 mg/5ml SOLUCIÓN INYECTABLE , 25 ampollas de 5 ml",
+    true,
+    false
+   ],
+   [
+    "FORTECORTIN 40 mg/5ml SOLUCIÓN INYECTABLE, 5 ampollas de 5 ml",
+    true,
+    false
+   ],
+   [
+    "FORTECORTIN 40 mg/5ml SOLUCIÓN INYECTABLE, 50 ampollas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1771370690000
+ },
+ "67455": {
+  "d": "dexametasona",
+  "nom": "DEXAMETASONA KERN PHARMA 4 mg/ml SOLUCION INYECTABLE EFG",
+  "lab": "Kern Pharma S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DEXAMETASONA KERN PHARMA 4 mg/ml SOLUCION INYECTABLE EFG , 100 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "DEXAMETASONA KERN PHARMA 4 mg/ml SOLUCION INYECTABLE EFG , 3 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1645745992000
+ },
+ "66038": {
+  "d": "esomeprazol",
+  "nom": "NEXIUM 40 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Grünenthal Pharma S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NEXIUM 40 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION , 10 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1755643364000
+ },
+ "86438": {
+  "d": "dexametasona",
+  "nom": "DEXAMETASONA KALCEKS 4 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Kalceks As",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DEXAMETASONA KALCEKS 4 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 100 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "DEXAMETASONA KALCEKS 4 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 100 ampollas de 1 ml",
+    false,
+    false
+   ],
+   [
+    "DEXAMETASONA KALCEKS 4 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 3 ampollas de1 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1678234620000
+ },
+ "28824": {
+  "d": "hidrocortisona",
+  "nom": "ACTOCORTINA 75 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE",
+  "lab": "Cheplapharm Arzneimittel Gmbh",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ACTOCORTINA 75 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE, 10 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1754691462000
+ },
+ "90505": {
+  "d": "hidrocortisona",
+  "nom": "HIDROCORTISONA NORMON 100 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "HIDROCORTISONA NORMON 100 MG POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 vial de 2 ml + 1 ampolla",
+    true,
+    false
+   ]
+  ],
+  "doc": 1762211976000
+ },
+ "34023": {
+  "d": "metilprednisolona",
+  "nom": "URBASON 40 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE",
+  "lab": "Fidia Farmaceutici S.P.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "URBASON 40 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE, 1 ampolla + 1 ampolla de disolvente",
+    true,
+    false
+   ]
+  ],
+  "doc": 1732663780000
+ },
+ "53202": {
+  "d": "metilprednisolona",
+  "nom": "SOLU-MODERIN 500 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE",
+  "lab": "Pfizer S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SOLU-MODERIN 500 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE , 1 vial + 1 vial de disolvente",
+    true,
+    false
+   ],
+   [
+    "SOLU-MODERIN 500 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE , 50 viales + 50 viales de disolvente",
+    false,
+    false
+   ]
+  ],
+  "doc": 1796370365000
+ },
+ "86292": {
+  "d": "hidrocortisona",
+  "nom": "HIDROCORTISONA LORIEN 100 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Lorien S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "HIDROCORTISONA LORIEN 100 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 vial",
+    true,
+    false
+   ],
+   [
+    "HIDROCORTISONA LORIEN 100 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 viales",
+    false,
+    false
+   ]
+  ],
+  "doc": 1793057191000
+ },
+ "71866": {
+  "d": "metilprednisolona",
+  "nom": "METILPREDNISOLONA NORMON 40 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "METILPREDNISOLONA NORMON 40 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG , 1 vial + 1 ampolla de disolvente",
+    true,
+    false
+   ]
+  ],
+  "doc": 1732146809000
+ },
+ "59559": {
+  "d": "octreotida",
+  "nom": "SANDOSTATIN 100 microgramos/ml SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Novartis Farmaceutica S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SANDOSTATIN  100 microgramos/ml SOLUCION INYECTABLE Y PARA PERFUSION , 5 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1705623174000
+ },
+ "69524": {
+  "d": "octreotida",
+  "nom": "OCTREOTIDA GP-PHARM 0,1 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Gp Pharm S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "OCTREOTIDA GP-PHARM 0,1 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG , 5 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1738192619000
+ },
+ "56245": {
+  "d": "fenitoina",
+  "nom": "FENITOINA RUBIO 50 MG/ML SOLUCIÓN INYECTABLE",
+  "lab": "Laboratorios Rubio S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FENITOINA RUBIO 50 MG/ML SOLUCIÓN INYECTABLE  ,  1 ampolla de 2 ml",
+    true,
+    false
+   ],
+   [
+    "FENITOINA RUBIO 50 MG/ML SOLUCIÓN INYECTABLE  , 1 ampolla de 5 ml",
+    false,
+    false
+   ],
+   [
+    "FENITOINA RUBIO 50 MG/ML SOLUCIÓN INYECTABLE  , 100 ampollas de 2 ml",
+    true,
+    false
+   ],
+   [
+    "FENITOINA RUBIO 50 MG/ML SOLUCIÓN INYECTABLE  , 100 ampollas de 5 ml",
+    false,
+    false
+   ],
+   [
+    "FENITOINA RUBIO 50 MG/ML SOLUCIÓN INYECTABLE  , 50 ampollas de 2 ml",
+    true,
+    false
+   ],
+   [
+    "FENITOINA RUBIO 50 MG/ML SOLUCIÓN INYECTABLE  , 50 ampollas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1626217380000
+ },
+ "65372": {
+  "d": "fenitoina",
+  "nom": "FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE",
+  "lab": "Altan Pharmaceuticals S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE ,  1 ampolla de 2 ml",
+    false,
+    false
+   ],
+   [
+    "FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE , 1 ampolla de 5 ml",
+    false,
+    false
+   ],
+   [
+    "FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE , 50 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "FENITOINA ALTAN 50 MG/ ML SOLUCION INYECTABLE , 50 ampollas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1785883651000
+ },
+ "76285": {
+  "d": "levetiracetam",
+  "nom": "LEVETIRACETAM NORMON 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "LEVETIRACETAM NORMON 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 10 viales de 5 ml",
+    false,
+    false
+   ],
+   [
+    "LEVETIRACETAM NORMON 100 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 50 viales de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1790159837000
+ },
+ "100146033": {
+  "d": "levetiracetam",
+  "nom": "KEPPRA 100 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Ucb Pharma",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "KEPPRA 100 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION , 10 viales de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": null
+ },
+ "3905": {
+  "d": "fenobarbital",
+  "nom": "LUMINAL 200 MG/ML SOLUCIÓN INYECTABLE",
+  "lab": "Kern Pharma S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "LUMINAL 200 MG/ML SOLUCIÓN INYECTABLE, 10 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1751360622000
+ },
+ "53939": {
+  "d": "tranexamico",
+  "nom": "AMCHAFIBRIN 500 mg SOLUCION INYECTABLE",
+  "lab": "Viatris Healthcare Limited",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "AMCHAFIBRIN 500 mg SOLUCION INYECTABLE, 100 ampollas de 5 ml",
+    false,
+    false
+   ],
+   [
+    "AMCHAFIBRIN 500 mg SOLUCION INYECTABLE, 6 ampollas de 5 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1785451004000
+ },
+ "88055": {
+  "d": "lacosamida",
+  "nom": "LACOSAMIDA FRESENIUS KABI 10 MG/ML SOLUCION PARA PERFUSION EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "LACOSAMIDA FRESENIUS KABI 10 MG/ML SOLUCION PARA PERFUSION EFG, 1 vial de 20 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1705537384000
+ },
+ "08470016": {
+  "d": "lacosamida",
+  "nom": "VIMPAT 10 mg/ml SOLUCION PARA PERFUSION",
+  "lab": "Ucb Pharma",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "VIMPAT 10 mg/ml SOLUCION PARA PERFUSION, 1 vial de 20 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": null
+ },
+ "90522": {
+  "d": "tranexamico",
+  "nom": "ACIDO TRANEXAMICO VIATRIS 100 MG/ML SOLUCION INYECTABLE EFG",
+  "lab": "Viatris Healthcare Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ACIDO TRANEXAMICO VIATRIS 100 MG/ML SOLUCION INYECTABLE EFG, 10 ampollas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1795738325000
+ },
+ "27262": {
+  "d": "vitaminak",
+  "nom": "KONAKION 10 mg/ml SOLUCION ORAL/SOLUCION INYECTABLE",
+  "lab": "Cheplapharm Arzneimittel Gmbh",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "KONAKION 10 mg/ml SOLUCION ORAL/SOLUCION INYECTABLE , 5 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "KONAKION 10 mg/ml SOLUCION ORAL/SOLUCION INYECTABLE , 50 ampollas de 1 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1696633603000
+ },
+ "86529": {
+  "d": "protamina",
+  "nom": "PROTAMINA SULFATO LEO PHARMA 1.400 UI ANTI-HEPARINA (10MG)/ML SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Leo Pharma A/S",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PROTAMINA SULFATO LEO PHARMA 1.400 UI ANTI-HEPARINA (10MG)/ML SOLUCION INYECTABLE Y PARA PERFUSION, 5 ampollas de 5 ml",
+    true,
+    false
+   ],
+   [
+    "PROTAMINA SULFATO LEO PHARMA 1.400 UI ANTI-HEPARINA (10MG)/ML SOLUCION INYECTABLE Y PARA PERFUSION, 50 ampollas de 5 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1647560594000
+ },
+ "07420002": {
+  "d": "hidroxocobalamina",
+  "nom": "CYANOKIT 5 g POLVO PARA SOLUCION PARA PERFUSION",
+  "lab": "Serb Sa",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "CYANOKIT 5 g POLVO PARA SOLUCION PARA PERFUSION, 1 vial",
+    true,
+    true
+   ]
+  ],
+  "doc": null
+ },
+ "88606": {
+  "d": "sugammadex",
+  "nom": "SUGAMMADEX NORMON 100 MG/ML SOLUCION INYECTABLE EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SUGAMMADEX NORMON 100 MG/ML SOLUCION INYECTABLE EFG, 10 viales de 2 ml",
+    true,
+    false
+   ],
+   [
+    "SUGAMMADEX NORMON 100 MG/ML SOLUCION INYECTABLE EFG, 10 viales de 5 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1740093791000
+ },
+ "08466001": {
+  "d": "sugammadex",
+  "nom": "BRIDION 100 MG/ML SOLUCION INYECTABLE",
+  "lab": "Merck Sharp & Dohme B.V.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "BRIDION 100 MG/ML SOLUCION INYECTABLE 10 viales de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": null
+ },
+ "58931": {
+  "d": "acetilcisteina",
+  "nom": "HIDONAC ANTIDOTO 200 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Zambon S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "HIDONAC ANTIDOTO 200 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION , 1 vial de 25 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1571955728000
+ },
+ "39393": {
+  "d": "oxitocina",
+  "nom": "SYNTOCINON 10UI/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN",
+  "lab": "Alfasigma S.P.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SYNTOCINON 10UI/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN, 10 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "SYNTOCINON 10UI/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN, 50 ampollas de 1 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1784586144000
+ },
+ "83282": {
+  "d": "oxitocina",
+  "nom": "OXITOCINA GRINDEKS 10 UI/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Grindeks As",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "OXITOCINA GRINDEKS 10 UI/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 ampollas de 1 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1781131558000
+ },
+ "17464": {
+  "d": "tiamina",
+  "nom": "BENERVA 100 MG/ML SOLUCION INYECTABLE",
+  "lab": "Teofarma S.R.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "BENERVA 100 MG/ML SOLUCION INYECTABLE, 10 ampollas de 1 ml",
+    false,
+    false
+   ],
+   [
+    "BENERVA 100 MG/ML SOLUCION INYECTABLE, 6 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1530694141000
  }
 }
