@@ -1,0 +1,1497 @@
+{
+ "70000": {
+  "d": "noradrenalina",
+  "nom": "NORADRENALINA NORMON 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NORADRENALINA NORMON 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 10 ampollas de 10 ml",
+    false,
+    false
+   ],
+   [
+    "NORADRENALINA NORMON 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 100 ampollas de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1789598721000
+ },
+ "85228": {
+  "d": "noradrenalina",
+  "nom": "NORADRENALINA KALCEKS 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Kalceks As",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NORADRENALINA KALCEKS 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG  10 ampollas de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1659741113000
+ },
+ "89183": {
+  "d": "noradrenalina",
+  "nom": "NORADRENALINA ALTAN 0,04 MG/ML SOLUCIÓN PARA PERFUSIÓN",
+  "lab": "Altan Pharmaceuticals Sa",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NORADRENALINA ALTAN 0,04 MG/ML SOLUCIÓN PARA PERFUSIÓN, 1 bolsa de 100 ml",
+    false,
+    false
+   ],
+   [
+    "NORADRENALINA ALTAN 0,04 MG/ML SOLUCIÓN PARA PERFUSIÓN, 10 bolsas de 100 ml",
+    true,
+    false
+   ],
+   [
+    "NORADRENALINA ALTAN 0,04 MG/ML SOLUCIÓN PARA PERFUSIÓN, 25 bolsas de 100 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1701762045000
+ },
+ "89669": {
+  "d": "noradrenalina",
+  "nom": "NORADRENALINA AGUETTANT 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Laboratoire Aguettant",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NORADRENALINA AGUETTANT 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 10 ampollas de 4 ml",
+    true,
+    false
+   ],
+   [
+    "NORADRENALINA AGUETTANT 1 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 10 ampollas de 8 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1748947262000
+ },
+ "67043": {
+  "d": "noradrenalina",
+  "nom": "NORAGES 1 MG/ML SOLUCION INYECTABLE",
+  "lab": "Altan Pharmaceuticals Sa",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NORAGES 1 MG/ML SOLUCION INYECTABLE, 10 ampollas de 4 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1648940223000
+ },
+ "62002": {
+  "d": "noradrenalina",
+  "nom": "NORADRENALINA B. BRAUN 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NORADRENALINA B. BRAUN 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial de 50 ml",
+    true,
+    false
+   ],
+   [
+    "NORADRENALINA B. BRAUN 0,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 10 ampollas de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1643417172000
+ },
+ "68552": {
+  "d": "adrenalina",
+  "nom": "ADRENALINA B. BRAUN 1 mg/ml SOLUCION INYECTABLE",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ADRENALINA B. BRAUN 1 mg/ml SOLUCION INYECTABLE , 10 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "ADRENALINA B. BRAUN 1 mg/ml SOLUCION INYECTABLE , 100 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1578529747000
+ },
+ "89175": {
+  "d": "adrenalina",
+  "nom": "ADRENALINA BASI 1 MG/ML SOLUCIÓN INYECTABLE",
+  "lab": "Laboratorios Basi Industria Farmaceutica S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ADRENALINA BASI 1 MG/ML SOLUCIÓN INYECTABLE, 10 ampollas de 1 ml",
+    false,
+    false
+   ],
+   [
+    "ADRENALINA BASI 1 MG/ML SOLUCIÓN INYECTABLE, 50 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1741650896000
+ },
+ "81446": {
+  "d": "adrenalina",
+  "nom": "ADRENALINA BRADEX 1 MG/ML SOLUCION INYECTABLE",
+  "lab": "Bradex S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ADRENALINA BRADEX 1 MG/ML SOLUCION INYECTABLE, 10 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "ADRENALINA BRADEX 1 MG/ML SOLUCION INYECTABLE, 25 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "ADRENALINA BRADEX 1 MG/ML SOLUCION INYECTABLE, 50 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1688598989000
+ },
+ "80831": {
+  "d": "adrenalina",
+  "nom": "ADRENALINA AGUETTANT 0,1 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+  "lab": "Laboratoire Aguettant",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ADRENALINA AGUETTANT 0,1 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA, 1 jeringa precargada de 10 ml",
+    false,
+    false
+   ],
+   [
+    "ADRENALINA AGUETTANT 0,1 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA, 10 jeringas precargadas de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1787609581000
+ },
+ "55454": {
+  "d": "dopamina",
+  "nom": "DOPAMINA GRIFOLS 200 mg SOLUCIÓN INYECTABLE",
+  "lab": "Laboratorios Grifols S.A.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "DOPAMINA GRIFOLS  200 mg SOLUCIÓN INYECTABLE, 6 ampollas de 5 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1432711892000
+ },
+ "90395": {
+  "d": "dopamina",
+  "nom": "DOPAMINA BASI 40 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Basi Industria Farmaceutica S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DOPAMINA BASI 40 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 6 ampollas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1749631578000
+ },
+ "85914": {
+  "d": "dobutamina",
+  "nom": "DOBUTAMINA HIKMA 12,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Hikma Farmaceutica (Portugal) S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DOBUTAMINA HIKMA 12,5 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 10 viales de 20 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1763421828000
+ },
+ "83405": {
+  "d": "vasopresina",
+  "nom": "EMPRESSIN 20 UI/ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Orpha-Devel Handels Und Vertriebs Gmbh",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "EMPRESSIN 20 UI/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 10 ampollas de 1 ml",
+    false,
+    false
+   ],
+   [
+    "EMPRESSIN 20 UI/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 10 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1775514989000
+ },
+ "54723": {
+  "d": "amiodarona",
+  "nom": "TRANGOREX 150 mg / 3 ml SOLUCION INYECTABLE",
+  "lab": "Sanofi Aventis S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "TRANGOREX 150 mg / 3 ml SOLUCION INYECTABLE , 120 ampollas de 3 ml",
+    false,
+    false
+   ],
+   [
+    "TRANGOREX 150 mg / 3 ml SOLUCION INYECTABLE , 6 ampollas de 3 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1730935204000
+ },
+ "60375": {
+  "d": "adenosina",
+  "nom": "ADENOCOR 6 mg/2 ml SOLUCION INYECTABLE",
+  "lab": "Sanofi Aventis S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ADENOCOR 6 mg/2 ml SOLUCION INYECTABLE , 6 viales de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1690929785000
+ },
+ "86371": {
+  "d": "adenosina",
+  "nom": "ADENOSINA HIKMA 6 MG/2ML SOLUCION INYECTABLE EFG",
+  "lab": "Hikma Farmaceutica (Portugal) S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ADENOSINA HIKMA 6 MG/2ML SOLUCION  INYECTABLE EFG, 10 ampollas",
+    true,
+    false
+   ]
+  ],
+  "doc": 1706915420000
+ },
+ "81604": {
+  "d": "adenosina",
+  "nom": "ADENOSINA KABI 3 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "ADENOSINA KABI 3 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA, 10 jeringas precargadas de 1 ml ",
+    false,
+    false
+   ],
+   [
+    "ADENOSINA KABI 3 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA, 10 jeringas precargadas de 2 ml ",
+    true,
+    true
+   ],
+   [
+    "ADENOSINA KABI 3 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA, 10 jeringas precargadas de 4 ml ",
+    false,
+    false
+   ]
+  ],
+  "doc": 1724364551000
+ },
+ "57127": {
+  "d": "nitroglicerina",
+  "nom": "SOLINITRINA FUERTE 5 MG/ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN",
+  "lab": "Kern Pharma S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SOLINITRINA FUERTE 5 MG/ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN, 12 ampollas de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1764977699000
+ },
+ "54575": {
+  "d": "nitroprusiato",
+  "nom": "NITROPRUSSIAT FIDES 50 MG POLVO PARA SOLUCION INYECTABLE",
+  "lab": "Viatris Healthcare Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NITROPRUSSIAT FIDES 50 MG POLVO PARA SOLUCION  INYECTABLE, 1 vial ",
+    true,
+    false
+   ]
+  ],
+  "doc": 1742252985000
+ },
+ "55318": {
+  "d": "labetalol",
+  "nom": "TRANDATE 5 mg/ml SOLUCIÓN INYECTABLE",
+  "lab": "Kern Pharma S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "TRANDATE 5 mg/ml SOLUCIÓN INYECTABLE, 5 ampollas de 20 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1720044588000
+ },
+ "89082": {
+  "d": "labetalol",
+  "nom": "LABETALOL S.A.L.F. 5 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "S.A.L.F. S.P.A. Laboratorio Farmacologico",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "LABETALOL S.A.L.F. 5 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 5 ampollas de 20 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1741306088000
+ },
+ "27535": {
+  "d": "atropina",
+  "nom": "ATROPINA B. BRAUN 1 mg/ml SOLUCION INYECTABLE",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ATROPINA B. BRAUN 1 mg/ml SOLUCION INYECTABLE , 10 ampollas de 1 ml",
+    false,
+    false
+   ],
+   [
+    "ATROPINA B. BRAUN 1 mg/ml SOLUCION INYECTABLE , 100 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1434457265000
+ },
+ "43064": {
+  "d": "atropina",
+  "nom": "ATROPINA SULFATO SERRA PAMIES 1 MG/ML SOLUCIÓN INYECTABLE",
+  "lab": "Laboratorios Serra Pamies S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ATROPINA SULFATO SERRA PAMIES 1 MG/ML SOLUCIÓN INYECTABLE 1 ampolla de 1 ml",
+    true,
+    false
+   ],
+   [
+    "ATROPINA SULFATO SERRA PAMIES 1 MG/ML SOLUCIÓN INYECTABLE 100 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1796080800000
+ },
+ "81510": {
+  "d": "atropina",
+  "nom": "ATROPINA AGUETTANT 0,1 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+  "lab": "Laboratoire Aguettant",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ATROPINA AGUETTANT 0,1 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA, 10 jeringas precargadas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1763078708000
+ },
+ "42221": {
+  "d": "morfina",
+  "nom": "MORFINA B. BRAUN 10 mg/ml SOLUCION INYECTABLE",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MORFINA B. BRAUN 10 mg/ml SOLUCION INYECTABLE , 1 ampolla de 1 ml",
+    true,
+    false
+   ],
+   [
+    "MORFINA B. BRAUN 10 mg/ml SOLUCION INYECTABLE , 10 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1759529458000
+ },
+ "37473": {
+  "d": "morfina",
+  "nom": "MORFINA SERRA 10 MG/ML SOLUCION INYECTABLE",
+  "lab": "Laboratorios Serra Pamies S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MORFINA SERRA 10 MG/ML SOLUCION INYECTABLE, 1 ampolla de 1 ml",
+    true,
+    false
+   ],
+   [
+    "MORFINA SERRA 10 MG/ML SOLUCION INYECTABLE, 10 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1789079686000
+ },
+ "82748": {
+  "d": "morfina",
+  "nom": "MORFINA B. BRAUN 1 MG/ML SOLUCION INYECTABLE",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MORFINA B. BRAUN 1 MG/ML SOLUCION INYECTABLE, 10 ampollas de1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1759529432000
+ },
+ "41764": {
+  "d": "fentanilo",
+  "nom": "FENTANEST 0,05 mg/ml SOLUCION INYECTABLE",
+  "lab": "Kern Pharma S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FENTANEST 0,05 mg/ml SOLUCION INYECTABLE , 5 ampollas de 3 ml",
+    true,
+    false
+   ],
+   [
+    "FENTANEST 0,05 mg/ml SOLUCION INYECTABLE, 10 ampollas de  2 ml",
+    false,
+    false
+   ],
+   [
+    "FENTANEST 0,05 mg/ml SOLUCION INYECTABLE, 10 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "FENTANEST 0,05 mg/ml SOLUCION INYECTABLE, 10 ampollas de 3 ml",
+    true,
+    false
+   ],
+   [
+    "FENTANEST 0,05 mg/ml SOLUCION INYECTABLE, 10 ampollas de 5 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1741304604000
+ },
+ "85456": {
+  "d": "fentanilo",
+  "nom": "FENTANILO KALCEKS 50 MICROGRAMOS/ML SOLUCION INYECTABLE EFG",
+  "lab": "Kalceks As",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FENTANILO KALCEKS 50 MICROGRAMOS/ML SOLUCION INYECTABLE EFG, 10 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "FENTANILO KALCEKS 50 MICROGRAMOS/ML SOLUCION INYECTABLE EFG, 10 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1714083124000
+ },
+ "88464": {
+  "d": "fentanilo",
+  "nom": "FENTANILO BASI 50 MICROGRAMOS/ML SOLUCION INYECTABLE EFG",
+  "lab": "Laboratorios Basi Industria Farmaceutica S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FENTANILO BASI 50 MICROGRAMOS/ML SOLUCION INYECTABLE EFG, 10 ampollas de 10 ml",
+    false,
+    false
+   ],
+   [
+    "FENTANILO BASI 50 MICROGRAMOS/ML SOLUCION INYECTABLE EFG, 10 ampollas de 3 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1715898219000
+ },
+ "65796": {
+  "d": "midazolam",
+  "nom": "MIDAZOLAM NORMON 5 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MIDAZOLAM NORMON 5 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG, 10 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "MIDAZOLAM NORMON 5 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG, 5 ampollas de 3 ml",
+    true,
+    false
+   ],
+   [
+    "MIDAZOLAM NORMON 5 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG, 50 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "MIDAZOLAM NORMON 5 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG, 50 ampollas de 3 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1777328509000
+ },
+ "65314": {
+  "d": "midazolam",
+  "nom": "MIDAZOLAM SERRACLINICS 5 MG/ML SOLUCIÓN INYECTABLE Y PARA PERFUSIÓN EFG",
+  "lab": "Laboratorios Serra Pamies S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MIDAZOLAM SERRACLINICS 5 MG/ML SOLUCIÓN INYECTABLE  Y PARA PERFUSIÓN EFG , 10 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "MIDAZOLAM SERRACLINICS 5 MG/ML SOLUCIÓN INYECTABLE  Y PARA PERFUSIÓN EFG , 10 ampollas de 10 ml",
+    false,
+    false
+   ],
+   [
+    "MIDAZOLAM SERRACLINICS 5 MG/ML SOLUCIÓN INYECTABLE  Y PARA PERFUSIÓN EFG , 10 viales de 20 ml",
+    true,
+    false
+   ],
+   [
+    "MIDAZOLAM SERRACLINICS 5 MG/ML SOLUCIÓN INYECTABLE  Y PARA PERFUSIÓN EFG , 5 ampollas de 3 ml",
+    false,
+    false
+   ],
+   [
+    "MIDAZOLAM SERRACLINICS 5 MG/ML SOLUCIÓN INYECTABLE  Y PARA PERFUSIÓN EFG , 50 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "MIDAZOLAM SERRACLINICS 5 MG/ML SOLUCIÓN INYECTABLE  Y PARA PERFUSIÓN EFG , 50 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "MIDAZOLAM SERRACLINICS 5 MG/ML SOLUCIÓN INYECTABLE  Y PARA PERFUSIÓN EFG , 50 ampollas de 3 ml",
+    true,
+    false
+   ],
+   [
+    "MIDAZOLAM SERRACLINICS 5 MG/ML SOLUCIÓN INYECTABLE  Y PARA PERFUSIÓN EFG , 50 viales de 20 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1789079723000
+ },
+ "67164": {
+  "d": "propofol",
+  "nom": "PROPOFOL LIPOVEN FRESENIUS 10 mg/ml EMULSION INYECTABLE Y PARA PERFUSION",
+  "lab": "Fresenius Kabi Deutschland Gmbh",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PROPOFOL LIPOVEN FRESENIUS 10 mg/ml EMULSION INYECTABLE Y PARA PERFUSION , 1 vial de 100 ml",
+    false,
+    false
+   ],
+   [
+    "PROPOFOL LIPOVEN FRESENIUS 10 mg/ml EMULSION INYECTABLE Y PARA PERFUSION , 1 vial de 20 ml",
+    false,
+    false
+   ],
+   [
+    "PROPOFOL LIPOVEN FRESENIUS 10 mg/ml EMULSION INYECTABLE Y PARA PERFUSION , 1 vial de 50 ml",
+    false,
+    false
+   ],
+   [
+    "PROPOFOL LIPOVEN FRESENIUS 10 mg/ml EMULSION INYECTABLE Y PARA PERFUSION , 10 viales de 100 ml",
+    true,
+    false
+   ],
+   [
+    "PROPOFOL LIPOVEN FRESENIUS 10 mg/ml EMULSION INYECTABLE Y PARA PERFUSION , 10 viales de 50 ml",
+    true,
+    false
+   ],
+   [
+    "PROPOFOL LIPOVEN FRESENIUS 10 mg/ml EMULSION INYECTABLE Y PARA PERFUSION , 5 ampollas de 20 ml",
+    true,
+    false
+   ],
+   [
+    "PROPOFOL LIPOVEN FRESENIUS 10 mg/ml EMULSION INYECTABLE Y PARA PERFUSION, 10 viales de 20 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1727476147000
+ },
+ "68903": {
+  "d": "midazolam",
+  "nom": "MIDAZOLAM B. BRAUN 5 mg/ml SOLUCION PARA INYECCION/PERFUSION EFG",
+  "lab": "B. Braun Melsungen Ag",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MIDAZOLAM B. BRAUN 5 mg/ml SOLUCION PARA INYECCION/PERFUSION EFG, 10 ampollas de 10 ml",
+    false,
+    false
+   ],
+   [
+    "MIDAZOLAM B. BRAUN 5 mg/ml SOLUCION PARA INYECCION/PERFUSION EFG, 10 ampollas de 3 ml",
+    false,
+    false
+   ],
+   [
+    "MIDAZOLAM B. BRAUN 5 mg/ml SOLUCION PARA INYECCION/PERFUSION EFG, 20 ampollas de 10 ml (LDPE Miniplasco Classic)",
+    false,
+    false
+   ],
+   [
+    "MIDAZOLAM B. BRAUN 5 mg/ml SOLUCION PARA INYECCION/PERFUSION EFG, 20 ampollas de 10 ml (LDPE Miniplasco Connect)",
+    true,
+    false
+   ]
+  ],
+  "doc": 1715206648000
+ },
+ "62953": {
+  "d": "propofol",
+  "nom": "PROPOFOL LIPURO 10 mg/ml EMULSIÓN INYECTABLE Y PARA PERFUSIÓN",
+  "lab": "B. Braun Melsungen Ag",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PROPOFOL LIPURO 10 mg/ml EMULSIÓN INYECTABLE Y PARA PERFUSIÓN , 1 vial de 100 ml",
+    false,
+    false
+   ],
+   [
+    "PROPOFOL LIPURO 10 mg/ml EMULSIÓN INYECTABLE Y PARA PERFUSIÓN , 1 vial de 50 ml",
+    false,
+    false
+   ],
+   [
+    "PROPOFOL LIPURO 10 mg/ml EMULSIÓN INYECTABLE Y PARA PERFUSIÓN , 10 viales de 20 ml",
+    false,
+    false
+   ],
+   [
+    "PROPOFOL LIPURO 10 mg/ml EMULSIÓN INYECTABLE Y PARA PERFUSIÓN , 5 ampollas de 20 ml",
+    true,
+    false
+   ],
+   [
+    "PROPOFOL LIPURO 10 mg/ml EMULSIÓN INYECTABLE Y PARA PERFUSIÓN, 10 viales de 100 ml",
+    true,
+    false
+   ],
+   [
+    "PROPOFOL LIPURO 10 mg/ml EMULSIÓN INYECTABLE Y PARA PERFUSIÓN, 10 viales de 50 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1725919785000
+ },
+ "84394": {
+  "d": "propofol",
+  "nom": "PROPOFOL BAXTER 10MG/ML EMULSION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Baxter Holding B.V.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PROPOFOL BAXTER 10MG/ML EMULSION INYECTABLE Y PARA PERFUSION EFG 1 vial de 100 ml",
+    true,
+    false
+   ],
+   [
+    "PROPOFOL BAXTER 10MG/ML EMULSION INYECTABLE Y PARA PERFUSION EFG 1 vial de 50 ml",
+    true,
+    false
+   ],
+   [
+    "PROPOFOL BAXTER 10MG/ML EMULSION INYECTABLE Y PARA PERFUSION EFG 10 viales de 20 ml",
+    false,
+    false
+   ],
+   [
+    "PROPOFOL BAXTER 10MG/ML EMULSION INYECTABLE Y PARA PERFUSION EFG 5 viales de 20 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1733959334000
+ },
+ "11718002": {
+  "d": "dexmedetomidina",
+  "nom": "DEXDOR 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION (25X2 ml)",
+  "lab": "Orion Corporation",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DEXDOR 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION (25X2 ml), 25 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": null
+ },
+ "85428": {
+  "d": "dexmedetomidina",
+  "nom": "DEXMEDETOMIDINA B. BRAUN 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "B. Braun Melsungen Ag",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "DEXMEDETOMIDINA B. BRAUN 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 10 ampollas de 10 ml",
+    false,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA B. BRAUN 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 10 ampollas de 2 ml",
+    true,
+    true
+   ],
+   [
+    "DEXMEDETOMIDINA B. BRAUN 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 10 ampollas de 4 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1758579431000
+ },
+ "84372": {
+  "d": "dexmedetomidina",
+  "nom": "DEXMEDETOMIDINA ALTAN 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Altan Pharmaceuticals S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DEXMEDETOMIDINA ALTAN 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 25 ampollas de 2 ml",
+    true,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA ALTAN 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 4 viales de 10 ml",
+    true,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA ALTAN 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 4 viales de 4 ml",
+    false,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA ALTAN 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 5 ampollas de 2 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1791240974000
+ },
+ "84826": {
+  "d": "dexmedetomidina",
+  "nom": "DEXMEDETOMIDINA KALCEKS 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Kalceks As",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DEXMEDETOMIDINA KALCEKS  100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 25 ampollas de 2 ml",
+    true,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA KALCEKS 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 4 viales de 10 ml",
+    false,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA KALCEKS 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 4 viales de 4 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1780438285000
+ },
+ "82586": {
+  "d": "dexmedetomidina",
+  "nom": "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Ever Valinject Gmbh",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 25 ampollas de 2 ml",
+    true,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 4 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 4 ampollas de 4 ml",
+    false,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 4 viales de 10 ml",
+    true,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 4 viales de 4 ml",
+    false,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 5 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 5 ampollas de 4 ml ",
+    false,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 5 viales de 10 ml",
+    false,
+    false
+   ],
+   [
+    "DEXMEDETOMIDINA EVER PHARMA 100 MICROGRAMOS/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 5 viales de 4 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1699918488000
+ },
+ "47034": {
+  "d": "ketamina",
+  "nom": "KETOLAR 50 mg/ml SOLUCION INYECTABLE",
+  "lab": "Pfizer S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "KETOLAR 50 mg/ml SOLUCION INYECTABLE , 1 vial de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1710977471000
+ },
+ "60354": {
+  "d": "potasio",
+  "nom": "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 x 10 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 x 20 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 x 5 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 100 x 10 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 100 x 20 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 100 x 5 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 10 ml  (MP Connect)",
+    true,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 10 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 20 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 20 ml (MP Connect)",
+    true,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 5 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 5 ml (MP Connect)",
+    true,
+    false
+   ]
+  ],
+  "doc": 1592951542000
+ },
+ "72540": {
+  "d": "potasio",
+  "nom": "CLORURO DE POTASIO SERRACLINICS 2 MEQ/ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Laboratorios Serra Pamies S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CLORURO DE POTASIO SERRACLINICS 2 MEQ/ML CONCENTRADO PARA SOLUCION PARA PERFUSION , 20 x 20 ml",
+    true,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO SERRACLINICS 2 MEQ/ML CONCENTRADO PARA SOLUCION PARA PERFUSION 20 x 10 ml",
+    true,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO SERRACLINICS 2 MEQ/ML CONCENTRADO PARA SOLUCION PARA PERFUSION 20 x 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1758935160000
+ },
+ "61371": {
+  "d": "potasio",
+  "nom": "CLORURO DE POTASIO MEINSOL 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CLORURO DE POTASIO MEINSOL 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION , 20 ampollas de 10 ml",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO MEINSOL 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION , 20 ampollas de 20 ml",
+    true,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO MEINSOL 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION , 20 ampollas de 5 ml",
+    true,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO MEINSOL 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION , 50 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO MEINSOL 2 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION , 50 ampollas de 5 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1439450114000
+ },
+ "60353": {
+  "d": "potasio",
+  "nom": "CLORURO DE POTASIO BRAUN 1 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CLORURO DE POTASIO BRAUN 1 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 x 10 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 1 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 x 20 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 1 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 100 x 10 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 1 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 100 x 20 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 1 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 10 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 1 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 10 ml (MP Connect)",
+    true,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 1 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 20 ml (MP Classic)",
+    false,
+    false
+   ],
+   [
+    "CLORURO DE POTASIO BRAUN 1 mEq/ml CONCENTRADO PARA SOLUCION PARA PERFUSION, 20 x 20 ml (MP Connect)",
+    false,
+    false
+   ]
+  ],
+  "doc": 1548890328000
+ },
+ "78350": {
+  "d": "magnesio",
+  "nom": "SULFATO DE MAGNESIO ALTAN 150 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Altan Pharmaceuticals Sa",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SULFATO DE MAGNESIO ALTAN 150 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG 10 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "SULFATO DE MAGNESIO ALTAN 150 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG 100 ampollas de 10 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1638246335000
+ },
+ "60324": {
+  "d": "bicarbonato",
+  "nom": "BICARBONATO SODICO 1M GRIFOLS SOLUCION INYECTABLE",
+  "lab": "Laboratorios Grifols S.A.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "BICARBONATO SODICO 1M GRIFOLS SOLUCION INYECTABLE , 1 ampolla de 10 ml",
+    false,
+    false
+   ],
+   [
+    "BICARBONATO SODICO 1M GRIFOLS SOLUCION INYECTABLE , 100 ampollas de 10 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1582844818000
+ },
+ "49811": {
+  "d": "bicarbonato",
+  "nom": "VENOFUSIN BICARBONATO SÓDICO 1 M SOLUCIÓN PARA PERFUSIÓN",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "VENOFUSIN BICARBONATO SÓDICO 1 M SOLUCIÓN PARA PERFUSIÓN , 1 frasco de 250 ml",
+    false,
+    false
+   ],
+   [
+    "VENOFUSIN BICARBONATO SÓDICO 1 M SOLUCIÓN PARA PERFUSIÓN , 10 frascos de 250 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1517921124000
+ },
+ "02230003": {
+  "d": "insulina",
+  "nom": "ACTRAPID 100 UI/ML SOLUCION INYECTABLE EN UN VIAL",
+  "lab": "Novo Nordisk A/S",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ACTRAPID 100 UI/ML SOLUCION INYECTABLE EN UN VIAL,  1 vial de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": null
+ },
+ "80664": {
+  "d": "insulina",
+  "nom": "HUMULINA REGULAR 100 UI/ML SOLUCION INYECTABLE EN VIAL",
+  "lab": "Lilly S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "HUMULINA REGULAR 100 UI/ML SOLUCION INYECTABLE EN VIAL, 1 vial de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1599867290000
+ },
+ "58691": {
+  "d": "heparina",
+  "nom": "HEPARINA SODICA ROVI 1000 UI/ml SOLUCIÓN INYECTABLE",
+  "lab": "Laboratorios Farmaceuticos Rovi S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "HEPARINA SODICA ROVI 1000 UI/ml SOLUCIÓN INYECTABLE ,  1 vial de 5 ml",
+    false,
+    false
+   ],
+   [
+    "HEPARINA SODICA ROVI 1000 UI/ml SOLUCIÓN INYECTABLE , 100 viales de 5 ml",
+    false,
+    false
+   ],
+   [
+    "HEPARINA SODICA ROVI 1000 UI/ml SOLUCIÓN INYECTABLE, 50 viales de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1760654987000
+ },
+ "58693": {
+  "d": "heparina",
+  "nom": "HEPARINA SODICA ROVI 5000 UI/ml SOLUCION INYECTABLE",
+  "lab": "Laboratorios Farmaceuticos Rovi S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "HEPARINA SODICA ROVI 5000 UI/ml SOLUCION INYECTABLE ,  100 viales de 5 ml",
+    false,
+    false
+   ],
+   [
+    "HEPARINA SODICA ROVI 5000 UI/ml SOLUCION INYECTABLE , 1 vial de 5 ml",
+    false,
+    false
+   ],
+   [
+    "HEPARINA SODICA ROVI 5000 UI/ml SOLUCION INYECTABLE, 50 viales de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1760655027000
+ },
+ "56465": {
+  "d": "heparina",
+  "nom": "HEPARINA SODICA SALA 1.000 UI/ml",
+  "lab": "Laboratorio Reig Jofre, S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "HEPARINA SODICA SALA 1.000 UI/ml,  1 vial de 5 ml",
+    false,
+    false
+   ],
+   [
+    "HEPARINA SODICA SALA 1.000 UI/ml,  100 viales de 5 ml",
+    false,
+    false
+   ],
+   [
+    "HEPARINA SODICA SALA 1.000 UI/ml, 50 viales de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1786140778000
+ },
+ "56029": {
+  "d": "heparina",
+  "nom": "HEPARINA SODICA SALA 5000 UI/ml",
+  "lab": "Laboratorio Reig Jofre, S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "HEPARINA SODICA SALA 5000 UI/ml ,  1 vial de 5 ml",
+    false,
+    false
+   ],
+   [
+    "HEPARINA SODICA SALA 5000 UI/ml ,  100 viales de 5 ml",
+    false,
+    false
+   ],
+   [
+    "HEPARINA SODICA SALA 5000 UI/ml, 50 viales de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1786140819000
+ },
+ "69533": {
+  "d": "naloxona",
+  "nom": "NALOXONA B. BRAUN 0,4 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "B. Braun Melsungen Ag",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NALOXONA B. BRAUN 0,4 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION, 10 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "NALOXONA B. BRAUN 0,4 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION, 5 ampollas de 1 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1536704854000
+ },
+ "54276": {
+  "d": "naloxona",
+  "nom": "NALOXONA KERN PHARMA 0,4 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Kern Pharma S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "NALOXONA KERN PHARMA 0,4 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION , 10 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1781043578000
+ },
+ "82819": {
+  "d": "naloxona",
+  "nom": "FOMED 0,4 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Medochemie Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FOMED 0,4 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 ampollas de 1 ml",
+    true,
+    false
+   ],
+   [
+    "FOMED 0,4 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 5 ampollas de 1 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1752186351000
+ },
+ "67260": {
+  "d": "flumazenilo",
+  "nom": "FLUMAZENILO FRESENIUS KABI 0,1 mg/ml INYECTABLE EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "FLUMAZENILO FRESENIUS KABI 0,1 mg/ml INYECTABLE EFG , 5 ampollas de 10 ml",
+    false,
+    false
+   ],
+   [
+    "FLUMAZENILO FRESENIUS KABI 0,1 mg/ml INYECTABLE EFG , 5 ampollas de 5 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1624574960000
+ },
+ "69020": {
+  "d": "flumazenilo",
+  "nom": "FLUMAZENIL B. BRAUN 0,1 mg/ml SOLUCION INYECTABLE EFG",
+  "lab": "B. Braun Melsungen Ag",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FLUMAZENIL B. BRAUN 0,1 mg/ml SOLUCION INYECTABLE EFG, 5 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "FLUMAZENIL B. BRAUN 0,1 mg/ml SOLUCION INYECTABLE EFG, 5 ampollas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1493377388000
+ },
+ "68190": {
+  "d": "flumazenilo",
+  "nom": "FLUMAZENIL ALTAN 0,1 MG/ML SOLUCION INYECTABLE EFG",
+  "lab": "Altan Pharmaceuticals Sa",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FLUMAZENIL ALTAN 0,1 MG/ML SOLUCION INYECTABLE EFG , 5 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "FLUMAZENIL ALTAN 0,1 MG/ML SOLUCION INYECTABLE EFG , 5 ampollas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1749079353000
+ },
+ "82049": {
+  "d": "flumazenilo",
+  "nom": "FLUMAZENILO HIKMA 0,1 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Hikma Farmaceutica (Portugal) S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FLUMAZENILO HIKMA 0,1 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 5 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "FLUMAZENILO HIKMA 0,1 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 5 ampollas de 5 ml ",
+    true,
+    false
+   ]
+  ],
+  "doc": 1520334267000
+ },
+ "57806": {
+  "d": "flumazenilo",
+  "nom": "ANEXATE 0,5 mg/5 ml SOLUCION INYECTABLE",
+  "lab": "Cheplapharm Arzneimittel Gmbh",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ANEXATE 0,5 mg/5 ml SOLUCION INYECTABLE , 5 ampollas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1612420032000
+ }
+}
