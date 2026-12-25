@@ -1,7 +1,7 @@
 /* Datos de Goteo. Salen de fichas técnicas de CIMA (AEMPS). La compatibilidad en Y suma una revisión del Hospital Clínic de Barcelona.
    ft: sección de la ficha base. Con nombre delante ('Normon 4.4'), sección de otra ficha listada en fuente.otras. */
 window.DATOS = {
-version: '1.5',
+version: '1.6',
 consulta: '25 de diciembre de 2026',
 acerca: 'Las preparaciones, dosis e incompatibilidades salen de las fichas técnicas publicadas en CIMA, la web de la Agencia Española de Medicamentos (AEMPS). Junto a cada dato está la sección de la ficha. La compatibilidad en Y se completa con una revisión del Hospital Clínic de Barcelona (Castells Lao y colaboradores, Med Intensiva, 2020). Si no coinciden, manda la ficha técnica y la app te lo dice. Las tablas en mL/h son cálculos hechos a partir de esas concentraciones. Cuando la ficha no dice algo, la app lo dice también. Goteo no sustituye a la prescripción, al protocolo de tu unidad ni a farmacia.',
 grupos: [
@@ -85,6 +85,19 @@ fuentesY: {
  verc: 'Manidon (reg. 39784), FT 4.3',
  som: 'Somatostatina Normon (reg. 69159), FT 6.2',
  arg: 'Arganova (reg. 74548), FT 4.4',
+ ins: 'Actrapid (reg. 02230003), FT 6.2',
+ dobx: 'Dobutamina Hikma (reg. 85914), FT 6.1',
+ dobf: 'Dobutamina Hikma (reg. 85914), FT 5.1',
+ norb: 'Noradrenalina B. Braun (reg. 62002), FT 6.1',
+ norn: 'Noradrenalina Normon (reg. 70000), FT 6.1',
+ seg: 'Seguril 20 mg (reg. 39968), FT 6.2',
+ rek: 'Remifentanilo Kern Pharma (reg. 73024), FT 3',
+ pan: 'Pantoprazol Tarbis (reg. 85793), FT 3',
+ eso: 'Esomeprazol Normon (reg. 76898), FT 6.1',
+ isoa: 'Aleudrina (reg. 47131), FT 4.3',
+ fnt: 'Fentanest (reg. 41764), FT 4.5',
+ adrb: 'Adrenalina Basi (reg. 89175), FT 4.5',
+ adrd: 'Adrenalina Bradex (reg. 81446), FT 4.5',
 },
 /* Revisión del Hospital Clínic (figura 2 y tablas 1 y 2), solo los fármacos de la app. c: compatibles; g: compatibles solo en suero glucosado; i: incompatibles; ic: compatibles hasta esas concentraciones (g/f: solo en suero glucosado/fisiológico). */
 rev: {
@@ -388,6 +401,23 @@ pares: [
  {a:'isoprenalina', b:'gluconato_ca', v:'no', d:'La ficha dice que el calcio es incompatible con los sulfatos, y la isoprenalina de Aleudrina va como sulfato. La de Labrycor va como clorhidrato.', s:'gca'},
  {a:'somatostatina', b:'bicarbonato', v:'no', d:'La somatostatina es inestable en soluciones alcalinas, y el bicarbonato lo es.', s:'som'},
  {a:'argatroban', b:'heparina', v:'no', d:'Tampoco por vías distintas: la heparina se suspende de 1 a 2 horas antes de empezar el argatrobán.', e:'No a la vez', s:'arg'},
+ {a:'insulina', b:'dobutamina', v:'no', d:'Los sulfitos degradan la insulina, y la dobutamina lleva metabisulfito. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz.', s:'ins+dobx'},
+ {a:'insulina', b:'noradrenalina', v:'con', d:'Los sulfitos degradan la insulina, y la noradrenalina de B. Braun y la de Normon llevan metabisulfito. Con esas manda la ficha: usa otra luz. Las de Kalceks, Aguettant, Altan y Norages no lo llevan, y la revisión del Hospital Clínic los da compatibles.', e:'Según la marca', s:'ins+norb+norn'},
+ {a:'furosemida', b:'ceftazidima', v:'no', d:'La ceftazidima de Kabi no admite soluciones con pH superior a 7,5, y la furosemida ronda el 9. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz.', s:'cazk+seg'},
+ {a:'furosemida', b:'remifentanilo', v:'no', d:'La furosemida puede precipitar con soluciones de pH inferior a 5,5, y el remifentanilo reconstituido tiene un pH de 2,5 a 3,5. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz.', s:'fur+rek'},
+ {a:'pantoprazol', b:'adrenalina', v:'no', d:'La adrenalina puede inactivarse en soluciones alcalinas, y el pantoprazol lo es: su pH es de 9 a 10,5. La revisión del Hospital Clínic los da compatibles según la concentración, pero manda la ficha: usa otra luz.', s:'adr+pan'},
+ {a:'pantoprazol', b:'dopamina', v:'no', d:'La dopamina es incompatible con sustancias alcalinas, y el pantoprazol lo es: su pH es de 9 a 10,5. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz.', s:'dopg+pan'},
+ {a:'pantoprazol', b:'morfina', v:'no', d:'La morfina es incompatible con los álcalis, y el pantoprazol lo es: su pH es de 9 a 10,5. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz.', s:'mor+pan'},
+ {a:'pantoprazol', b:'somatostatina', v:'no', d:'La somatostatina es inestable en soluciones alcalinas, y el pantoprazol lo es: su pH es de 9 a 10,5. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz.', s:'som+pan'},
+ {a:'esomeprazol', b:'adrenalina', v:'con', d:'La adrenalina puede inactivarse en soluciones alcalinas. La ficha del esomeprazol no dice su pH, solo que lleva hidróxido de sodio para ajustarlo. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz hasta que farmacia lo confirme.', e:'Sin confirmar', s:'adr+eso'},
+ {a:'esomeprazol', b:'cisatracurio', v:'con', d:'El cisatracurio no admite soluciones alcalinas a la vez por la misma aguja. La ficha del esomeprazol no dice su pH, solo que lleva hidróxido de sodio para ajustarlo. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz hasta que farmacia lo confirme.', e:'Sin confirmar', s:'cis+eso'},
+ {a:'esomeprazol', b:'morfina', v:'con', d:'La morfina es incompatible con los álcalis. La ficha del esomeprazol no dice su pH, solo que lleva hidróxido de sodio para ajustarlo. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz hasta que farmacia lo confirme.', e:'Sin confirmar', s:'mor+eso'},
+ {a:'esomeprazol', b:'somatostatina', v:'con', d:'La somatostatina es inestable en soluciones alcalinas. La ficha del esomeprazol no dice su pH, solo que lleva hidróxido de sodio para ajustarlo. La revisión del Hospital Clínic los da compatibles, pero manda la ficha: usa otra luz hasta que farmacia lo confirme.', e:'Sin confirmar', s:'som+eso'},
+ {a:'isoprenalina', b:'dobutamina', v:'no', d:'Tampoco por vías distintas: la ficha de Aleudrina contraindica usarla con otros agonistas beta-1 potentes, por riesgo de arritmias, y la dobutamina lo es. La revisión del Hospital Clínic los da compatibles en la vía, pero manda la ficha.', e:'No a la vez', s:'isoa+dobf'},
+ {a:'fentanilo', b:'adrenalina', v:'con', d:'La ficha de Fentanest dice que la adrenalina no debe usarse nunca como vasoactivo con el fentanilo, porque puede bajar la tensión. Las de Basi y Kalceks no lo recogen. La revisión del Hospital Clínic los da compatibles en la vía, pero con Fentanest manda la ficha: confírmalo con el médico.', e:'Según la marca', s:'fnt'},
+ {a:'adrenalina', b:'dobutamina', v:'con', d:'Las fichas de Adrenalina Basi y Bradex dicen que no debe darse a la vez que otros simpaticomiméticos, y la dobutamina lo es: se suman los efectos. La revisión del Hospital Clínic los da compatibles en la vía, pero con esas marcas manda la ficha: confírmalo con el médico.', e:'Según la marca', s:'adrb+adrd'},
+ {a:'adrenalina', b:'dopamina', v:'con', d:'Las fichas de Adrenalina Basi y Bradex dicen que no debe darse a la vez que otros simpaticomiméticos, y la dopamina lo es: se suman los efectos. La revisión del Hospital Clínic los da compatibles en la vía, pero con esas marcas manda la ficha: confírmalo con el médico.', e:'Según la marca', s:'adrb+adrd'},
+ {a:'adrenalina', b:'noradrenalina', v:'con', d:'Las fichas de Adrenalina Basi y Bradex dicen que no debe darse a la vez que otros simpaticomiméticos, y la noradrenalina lo es: se suman los efectos. La revisión del Hospital Clínic los da compatibles en la vía y solo en suero glucosado, pero con esas marcas manda la ficha: confírmalo con el médico.', e:'Según la marca', s:'adrb+adrd'},
 ],
 
 /* están en la revisión, pero no tienen inyectable en CIMA: sin ficha técnica no hay preparación que dar */
@@ -502,7 +532,7 @@ farmacos: [
  ],
  estab:[{t:'24 horas', d:'A 25 °C una vez diluida.', ft:'6.3'}],
  conf:['Dilución estándar: bolsa o jeringa.','Si las concentraciones altas van por vía central.'],
- y:{t:'La ficha indica no usarla con agentes que lleven metabisulfito y etanol.', ft:'6.2'},
+ y:{t:'La ficha indica no usarla con productos que lleven metabisulfito y etanol. Ninguna ficha consultada para la app recoge los dos juntos.', ft:'6.2'},
  fuente:{nom:'Dobutamina Hikma 12,5 mg/mL', reg:'85914', rev:'octubre de 2025'},
 },
 {
@@ -641,7 +671,7 @@ farmacos: [
   ], n:'Cálculo. Con la dilución de Aleudrina, la tabla no sirve.'},
  ],
  nunca:[
-  {t:'Con adrenalina', d:'Contraindicada.', ft:'4.3'},
+  {t:'Con adrenalina', d:'Contraindicada. Aleudrina, tampoco con otros agonistas beta-1 potentes.', ft:'4.3; Aleudrina 4.3'},
   {t:'En la intoxicación digitálica', d:'Contraindicada.', ft:'4.3'},
   {t:'Con angina, infarto o taquiarritmias', d:'Contraindicada. Tampoco si ya hay arritmias ventriculares.', ft:'4.3'},
   {t:'Aleudrina con estenosis aórtica o hipertiroidismo', d:'Su ficha la contraindica.', ft:'Aleudrina 4.3'},
@@ -2133,8 +2163,8 @@ farmacos: [
  ],
  estab:[{t:'12 horas', d:'A 25 °C, reconstituido o diluido. Por riesgo microbiológico, mejor al momento.', ft:'6.3'}],
  conf:['Perfusión continua en la hemorragia digestiva: esta ficha no la recoge; la del esomeprazol, sí.'],
- y:{t:'La ficha indica no mezclarlo con otros medicamentos.', ft:'6.2'},
- fuente:{nom:'Pantoprazol Normon 40 mg', reg:'69698', rev:'julio de 2019', otras:[{k:'Anagastra', nom:'Anagastra 40 mg', reg:'62023', rev:'marzo de 2026'}]},
+ y:{t:'Es alcalino: su pH es de 9 a 10,5. La ficha indica no mezclarlo con otros medicamentos.', ft:'Tarbis 3; 6.2'},
+ fuente:{nom:'Pantoprazol Normon 40 mg', reg:'69698', rev:'julio de 2019', otras:[{k:'Anagastra', nom:'Anagastra 40 mg', reg:'62023', rev:'marzo de 2026'}, {k:'Tarbis', nom:'Pantoprazol Tarbis 40 mg', reg:'85793', rev:'marzo de 2026'}]},
 },
 {
  id:'esomeprazol', n:'Esomeprazol', alt:'nexium ibp hemorragia digestiva', g:'dig', color:'blanco',
@@ -2445,7 +2475,7 @@ farmacos: [
  ],
  estab:[{t:'8 horas', d:'Preparada, a 25 °C.', ft:'6.4'},{t:'24 horas', d:'Preparada, en nevera.', ft:'6.4'},{t:'La de Kabi', d:'6 horas a 25 °C y 12 horas a 5 °C.', ft:'Kabi 6.3'}],
  conf:['Si en tu unidad se pone intermitente o en perfusión continua.'],
- y:{t:'No la mezcles con aminoglucósidos, vancomicina ni bicarbonato.', ft:'6.2'},
+ y:{t:'No la mezcles con aminoglucósidos, vancomicina ni bicarbonato. Mientras pasa, la de Kabi aconseja interrumpir la otra solución.', ft:'6.2; Kabi 6.6', parte:'Pero la ficha de Ceftazidima Kabi aconseja interrumpir la otra solución mientras pasa. No pares una perfusión continua para ponerla: usa otra luz.', e:'Mejor otra luz'},
  fuente:{nom:'Ceftazidima Normon 1 g', reg:'67007', rev:'octubre de 2024', otras:[{k:'2 g', nom:'Ceftazidima Normon 2 g', reg:'67008', rev:'octubre de 2024'},{k:'Kabi', nom:'Ceftazidima Kabi 2 g', reg:'72674', rev:'junio de 2024'}]},
 },
 {

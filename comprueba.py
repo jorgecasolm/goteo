@@ -85,7 +85,7 @@ for f in D['farmacos']:
 for p in D['pares']:
     if p['a'] not in ids or p['b'] not in ids: err.append(f'par {p}')
     if p['s']==D['rev']['s']: err.append(f'par con la revisión como fuente {p}'); continue
-    m=re.search(r'reg\. (\w+)\), FT ([\d.]+)',D['fuentesY'][p['s']]); rev.append(('PAR',p['a']+'+'+p['b']+' '+p['v'],p['d']+' '+p.get('cond',''),m[0],mejor(sec(m[1],m[2]),' '.join((p['a'],p['b'],p['d'])))))
+    for k in p['s'].split('+'): m=re.search(r'reg\. (\w+)\), FT ([\d.]+)',D['fuentesY'][k]); rev.append(('PAR',p['a']+'+'+p['b']+' '+p['v'],p['d']+' '+p.get('cond',''),m[0],mejor(sec(m[1],m[2]),' '.join((p['a'],p['b'],p['d'])))))
 # ---- revisión del Hospital Clínic: parejas únicas, con concentración, y sin chocar con las fichas sin avisar
 R=D['rev']; vis={}
 for k in 'cgi':
@@ -101,8 +101,22 @@ if cuenta!={'c':244,'g':55,'i':67,'ic':27}: err.append(f'rev: totales {cuenta}')
 for p in D['pares']:
     v=vis.get(frozenset((p['a'],p['b'])))
     choca=v and p['v']!={'c':'si','i':'no'}.get(v[0])   # manda la ficha, pero hay que decir que la revisión opina otra cosa
-    if choca and (p['v'] not in ('si','no') or 'manda la ficha' not in p['d']): err.append(f"no avisa de que la revisión dice otra cosa: {p['a']}+{p['b']}")
+    if choca and (p['v'] not in ('si','no','con') or 'manda la ficha' not in p['d']): err.append(f"no avisa de que la revisión dice otra cosa: {p['a']}+{p['b']}")
     if 'manda la ficha' in p['d'] and not choca: err.append(f"dice que la revisión no coincide, y sí: {p['a']}+{p['b']}")
+# ---- la ficha a veces prohíbe un tipo de sustancia sin nombrar el fármaco: ninguna de estas parejas puede salir en verde
+CLASES=[('alcalinas','bicarbonato furosemida pantoprazol esomeprazol','adrenalina noradrenalina dopamina dobutamina isoprenalina fenilefrina midazolam morfina cisatracurio naloxona somatostatina ceftazidima'),
+ ('con sulfitos','adrenalina noradrenalina dopamina dobutamina isoprenalina','insulina naloxona'),
+ ('muy ácidas','adrenalina noradrenalina remifentanilo','furosemida'),
+ ('que precipitan con el calcio','magnesio isoprenalina adrenalina noradrenalina fentanilo','cloruro_ca gluconato_ca'),
+ ('con magnesio','magnesio','morfina cloruro_ca gluconato_ca bicarbonato'),
+ ('simpaticomiméticas','dobutamina adrenalina','isoprenalina'),('simpaticomiméticas','dobutamina dopamina noradrenalina fenilefrina','adrenalina')]
+yd={f['id']:f.get('y') or {} for f in D['farmacos']}; pf={frozenset((p['a'],p['b'])):p['v'] for p in D['pares']}
+for cl,xs,ys in CLASES:
+    for x in xs.split():
+        for y in ys.split():
+            q=frozenset((x,y)); k=vis.get(q)
+            verde=pf.get(q)=='si' or (q not in pf and k and k[0]!='i' and not any(yd[z].get('solo') or yd[z].get('parte') for z in q))
+            if len(q)==2 and verde: err.append(f'una ficha no admite sustancias {cl} y la pareja sale compatible: {x}+{y}')
 # ---- tablas mL/h recalculadas
 n=lambda s:float(re.search(r'\d[\d.]*(?:,\d+)?',s)[0].replace('.','').replace(',','.'))
 F={f['id']:f for f in D['farmacos']}

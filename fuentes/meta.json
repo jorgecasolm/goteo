@@ -4268,5 +4268,25 @@
    ]
   ],
   "doc": 1719267242000
+ },
+ "85793": {
+  "d": "pantoprazol",
+  "nom": "PANTOPRAZOL TARBIS 40 MG POLVO PARA SOLUCION INYECTABLE EFG",
+  "lab": "Tarbis Farma S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PANTOPRAZOL TARBIS 40 MG POLVO PARA SOLUCION INYECTABLE EFG, 1 vial",
+    false,
+    false
+   ],
+   [
+    "PANTOPRAZOL TARBIS 40 MG POLVO PARA SOLUCION INYECTABLE EFG, 20 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1776206514000
  }
 }

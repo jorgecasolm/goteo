@@ -15,7 +15,7 @@ P={ # principal primero
 "naloxona":["69533","54276","82819"],"flumazenilo":["67260","69020","68190","82049","57806"],
 # segunda tanda
 "paracetamol":["75594","71530"],"ketorolaco":["70102","58976"],"diazepam":["39943","89559"],"digoxina":["34753"],
-"manitol":["43560","43559","42569"],"albumina":["46162","46964","70739"],"pantoprazol":["69698","62023"],"ondansetron":["69380","68195","59071"],
+"manitol":["43560","43559","42569"],"albumina":["46162","46964","70739"],"pantoprazol":["69698","62023","85793"],"ondansetron":["69380","68195","59071"],
 "metoclopramida":["40256","78556"],"esomeprazol":["76898","66038"],"dexametasona":["67455","57036","86438"],"hidrocortisona":["28824","90505","86292"],
 "metilprednisolona":["34023","53202","71866"],"octreotida":["59559","69524"],"fenitoina":["56245","65372"],"levetiracetam":["76285","100146033"],
 "fenobarbital":["3905"],"lacosamida":["08470016","88055"],"tranexamico":["53939","90522"],"vitaminak":["27262"],"protamina":["86529"],

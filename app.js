@@ -98,15 +98,15 @@ function anota(a, b, v, ca, cb, su) {
   if (v === 'no') { p.d = REV + 'incompatibles en Y.'; return; }
   if (solo) { Object.assign(p, {v: 'no', e: solo.y.e || 'Vía exclusiva', solo, s: citaY(solo), rev: true, d: `${soloY(solo)} ${REV}compatibles${en}, pero manda la ficha${solo.y.por ? '' : ': usa otra luz'}.`}); return; }
   p.cond = `${porId[a].n} ${ca} y ${min(porId[b].n)} ${cb}${su ? `, en ${SUERO[su]}` : ''}.`;
-  if (parte) { p.v = 'con'; p.e = parte.y.e; p.d = `${REV}compatibles en Y${en}. ${parte.y.parte}`; }
-  else if (v === 'ic') { p.v = 'con'; p.e = 'Según concentración'; p.d = `${REV}compatibles${en && en + ' y'} hasta las concentraciones de abajo. Si alguno va más concentrado, usa otra luz.`; }
+  if (v === 'ic') { p.v = 'con'; p.e = 'Según concentración'; p.d = `${REV}compatibles${en && en + ' y'} hasta las concentraciones de abajo. Si alguno va más concentrado, usa otra luz.`; }
   else if (su) { p.v = 'con'; p.e = 'Solo en ' + SUERO[su]; p.d = `${REV}compatibles en Y${en}.`; }
   else p.d = REV + 'compatibles en Y.';
+  if (parte) { p.v = 'con'; p.e = parte.y.e; p.d += ' ' + parte.y.parte; }
 }
 for (const [k, v, su] of [['c', 'si'], ['g', 'si', 'g'], ['i', 'no']]) for (const [a, bs] of Object.entries(D.rev[k])) for (const b of bs.split(' ')) anota(a, b, v, D.rev.conc[a], D.rev.conc[b], su);
 for (const [a, ca, b, cb, su] of D.rev.ic) anota(a, b, 'ic', ca, cb, su);
 /* Después, las fichas técnicas, que mandan. Si la revisión recoge la misma pareja, se cita también. */
-for (const p of D.pares) { const k = clave(p.a, p.b), r = PARES[k]; PARES[k] = {...p, cond: p.cond || (p.v === 'si' && r?.cond), rev: !!r}; }
+for (const p of D.pares) { const k = clave(p.a, p.b), r = PARES[k]; PARES[k] = {...p, cond: p.cond || (p.v !== 'no' && r?.cond), rev: !!r}; }
 /* sin pareja anotada, los fármacos con y.solo no van con ninguno */
 const par = (a, b) => { const p = PARES[clave(a, b)], s = [a, b].map(i => porId[i]).find(f => f.y?.solo); return p || (s && {a, b, v: 'no', e: s.y.e || 'Vía exclusiva', solo: s, d: soloY(s), s: citaY(s)}); };
 function resY() {
@@ -116,7 +116,7 @@ function resY() {
     const p = par(ya, yb), a = porId[ya], b = porId[yb];
     const avisos = [a, b].filter(f => f.y && p?.solo !== f).map(f => `<p><b>${esc(f.n)}:</b> ${esc(f.y.t)}${ft(f.y.ft)}</p>`).join('');
     if (!p) return `<div class="res"><h2>Sin datos</h2><p>No hay información de ${esc(a.n)} con ${esc(b.n)} en las fuentes consultadas. Trátalos como incompatibles: usa otra luz o pregunta a farmacia.</p>${avisos}</div>`;
-    return `<div class="res ${p.v}"><h2>${rot(p)}</h2><p>${esc(p.d)}</p>${p.cond ? `<p><b>Condiciones del estudio:</b> ${esc(p.cond)}</p>` : ''}${avisos}<p class="peq">Fuente: ${esc(D.fuentesY[p.s] || p.s)}${p.rev ? `. También: ${esc(D.fuentesY[D.rev.s])}` : ''}.</p></div>`;
+    return `<div class="res ${p.v}"><h2>${rot(p)}</h2><p>${esc(p.d)}</p>${p.cond ? `<p><b>Condiciones del estudio:</b> ${esc(p.cond)}</p>` : ''}${avisos}<p class="peq">Fuente: ${esc(p.s.split('+').map(k => D.fuentesY[k] || k).join('; '))}${p.rev ? `. También: ${esc(D.fuentesY[D.rev.s])}` : ''}.</p></div>`;
   }
   const id = ya || yb, f = porId[id];
   const con = F.filter(o => o.id !== id).map(o => ({p: par(id, o.id), o})).filter(x => x.p);
