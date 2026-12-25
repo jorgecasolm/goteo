@@ -3668,5 +3668,335 @@
    ]
   ],
   "doc": 1560169740000
+ },
+ "76000": {
+  "d": "cisatracurio",
+  "nom": "CISATRACURIO NORMON 2 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CISATRACURIO NORMON 2 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG , 5 viales de 10 ml",
+    true,
+    false
+   ],
+   [
+    "CISATRACURIO NORMON 2 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG , 5 viales de 2,5 ml",
+    false,
+    false
+   ],
+   [
+    "CISATRACURIO NORMON 2 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG , 5 viales de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1626736844000
+ },
+ "56508": {
+  "d": "furosemida",
+  "nom": "SEGURIL 250 mg/25 ml SOLUCION INYECTABLE",
+  "lab": "Sanofi Aventis S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SEGURIL 250 mg/25 ml SOLUCION INYECTABLE , 6 ampollas de 25 ml ",
+    true,
+    false
+   ]
+  ],
+  "doc": 1709077343000
+ },
+ "68258": {
+  "d": "furosemida",
+  "nom": "FUROSEMIDA ALTAN 250mg/ 25ml SOLUCION PARA PERFUSION EFG",
+  "lab": "Altan Pharmaceuticals Sa",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FUROSEMIDA ALTAN 250mg/ 25ml SOLUCION PARA PERFUSION EFG , 50 ampollas de 25 ml",
+    false,
+    false
+   ],
+   [
+    "FUROSEMIDA ALTAN 250mg/ 25ml SOLUCION PARA PERFUSION EFG 10 ampollas de 25 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1746656669000
+ },
+ "39968": {
+  "d": "furosemida",
+  "nom": "SEGURIL 20 mg/2ml SOLUCION INYECTABLE",
+  "lab": "Sanofi Aventis S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SEGURIL 20 mg/2ml SOLUCION INYECTABLE , 5 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1709077273000
+ },
+ "69097": {
+  "d": "furosemida",
+  "nom": "FUROSEMIDA FRESENIUS KABI 20 MG/2 ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "FUROSEMIDA FRESENIUS KABI 20 MG/2 ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 100 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "FUROSEMIDA FRESENIUS KABI 20 MG/2 ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 5 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "FUROSEMIDA FRESENIUS KABI 20 MG/2 ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 50 ampollas de 2 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1693868434000
+ },
+ "62168": {
+  "d": "furosemida",
+  "nom": "FUROSEMIDA PHYSAN 20mg/2ml SOLUCIÓN INYECTABLE EFG",
+  "lab": "Laphysan S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FUROSEMIDA PHYSAN 20mg/2ml SOLUCIÓN INYECTABLE EFG , 100 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "FUROSEMIDA PHYSAN 20mg/2ml SOLUCIÓN INYECTABLE EFG , 5 ampollas de 2 ml",
+    false,
+    false
+   ],
+   [
+    "FUROSEMIDA PHYSAN 20mg/2ml SOLUCIÓN INYECTABLE EFG,50 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1720651105000
+ },
+ "75987": {
+  "d": "cisatracurio",
+  "nom": "CISATRACURIO NORMON 5 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CISATRACURIO NORMON 5 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 vial de 30 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1626736932000
+ },
+ "86087": {
+  "d": "cisatracurio",
+  "nom": "CISATRACURIO KALCEKS 2 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Kalceks As",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CISATRACURIO KALCEKS 2 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 5 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "CISATRACURIO KALCEKS 2 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 5 ampollas de 2,5 ml",
+    false,
+    false
+   ],
+   [
+    "CISATRACURIO KALCEKS 2 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 5 ampollas de 5 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1651618279000
+ },
+ "76234": {
+  "d": "remifentanilo",
+  "nom": "REMIFENTANILO NORMON 2 MG POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "REMIFENTANILO NORMON 2 MG POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 5 viales",
+    true,
+    false
+   ],
+   [
+    "REMIFENTANILO NORMON 2 MG POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 50 viales",
+    false,
+    false
+   ]
+  ],
+  "doc": 1788819769000
+ },
+ "61489": {
+  "d": "remifentanilo",
+  "nom": "ULTIVA 2 mg POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Aspen Pharma Trading Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ULTIVA 2 mg  POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION , 5 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1734135043000
+ },
+ "61490": {
+  "d": "remifentanilo",
+  "nom": "ULTIVA 5 mg POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Aspen Pharma Trading Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ULTIVA 5 mg POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION , 5 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1734135087000
+ },
+ "61488": {
+  "d": "remifentanilo",
+  "nom": "ULTIVA 1 mg POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Aspen Pharma Trading Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ULTIVA 1 mg POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION , 5 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1734134999000
+ },
+ "73024": {
+  "d": "remifentanilo",
+  "nom": "REMIFENTANILO KERN PHARMA 2 mg POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Kern Pharma S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "REMIFENTANILO KERN PHARMA 2 mg POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG , 5 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1797550453000
+ },
+ "58849": {
+  "d": "milrinona",
+  "nom": "COROTROPE 1 mg/ml SOLUCIÓN INYECTABLE",
+  "lab": "Sanofi Aventis S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "COROTROPE 1 mg/ml SOLUCIÓN INYECTABLE , 10 ampollas de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1673309111000
+ },
+ "79907": {
+  "d": "remifentanilo",
+  "nom": "REMIFENTANILO NORIDEM 2 MG POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Noridem Enterprises Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "REMIFENTANILO NORIDEM 2 MG POLVO PARA CONCENTRADO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG , 5 viales de 2 mg",
+    true,
+    false
+   ]
+  ],
+  "doc": 1768001060000
+ },
+ "91153": {
+  "d": "milrinona",
+  "nom": "MILRINONA LORIEN 1 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Lorien S.L.",
+  "comerc": false,
+  "psum": false,
+  "pres": [
+   [
+    "MILRINONA LORIEN 1 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 ampolla de 10 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1776156265000
+ },
+ "49072": {
+  "d": "cloruro_ca",
+  "nom": "CLORURO DE CALCIO BRAUN 100 mg/ml SOLUCION INYECTABLE",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CLORURO DE CALCIO BRAUN 100 mg/ml SOLUCION INYECTABLE, 100 ampollas de 10 ml",
+    true,
+    false
+   ],
+   [
+    "CLORURO DE CALCIO BRAUN 100 mg/ml SOLUCION INYECTABLE, 5 ampollas de 10 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1495058647000
+ },
+ "69465": {
+  "d": "gluconato_ca",
+  "nom": "SUPLECAL MINIPLASCO SOLUCION INYECTABLE",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SUPLECAL MINIPLASCO SOLUCION INYECTABLE, 20 ampollas de 10 ml (miniplacco connect)",
+    true,
+    false
+   ],
+   [
+    "SUPLECAL MINIPLASCO SOLUCION INYECTABLE, 20 ampollas de 10 ml (miniplasco classic)",
+    false,
+    false
+   ]
+  ],
+  "doc": 1558650768000
  }
 }

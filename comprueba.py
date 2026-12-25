@@ -34,8 +34,10 @@ def numsft(s):
         if re.search(rf'\b{p}\b',s.lower()): out.add(n)
     return out
 err=[];avi=[];rev=[]
+js=subprocess.run(['node','--check','app.js'],capture_output=True,text=True)
+if js.returncode: err.append('app.js: '+js.stderr.strip()[-200:])
 ids={f['id'] for f in D['farmacos']}; gr={g['id'] for g in D['grupos']}
-cols={'violeta','azul','amarillo','naranja','verde','blanco'}; ico={'ampolla','vial','bolsa','bomba','jeringa'}
+cols={'violeta','azul','amarillo','naranja','verde','rojo','blanco'}; ico={'ampolla','vial','bolsa','bomba','jeringa'}
 def cita(f,ft):
     """devuelve [(reg,seccion)]"""
     out=[]; base=f['fuente']['reg']; otras={o['k']:o['reg'] for o in f['fuente'].get('otras',[])}
@@ -95,7 +97,7 @@ for a,_,b,_,su in R['ic']:
 for q,v in vis.items():
     if len(q)!=2 or len(v)!=1 or any(x not in ids or x not in R['conc'] for x in q): err.append(f'rev {sorted(q)} {v}')
 cuenta={k:sum(v==[k] for v in vis.values()) for k in ('c','g','i','ic')}
-if cuenta!={'c':115,'g':36,'i':41,'ic':11}: err.append(f'rev: totales {cuenta}')
+if cuenta!={'c':197,'g':48,'i':58,'ic':17}: err.append(f'rev: totales {cuenta}')
 for p in D['pares']:
     v=vis.get(frozenset((p['a'],p['b'])))
     if v and p['v']!='duda' and p['v']!={'c':'si','i':'no'}.get(v[0]): err.append(f"rev contradice a la ficha: {p['a']}+{p['b']}")
@@ -130,6 +132,9 @@ filas('esomeprazol',0,lambda d:d/.8,lambda d:80/d); filas('dexametasona',0,lambd
 filas('aciclovir',0,lambda p:10*p,lambda p:.4*p,lambda p:-(-10*p//500)); filas('amikacina',0,lambda p:15*p,lambda p:.06*p)
 filas('azitromicina',0,lambda v:500/v); filas('gentamicina',0,lambda p:5*p,lambda p:p/8,lambda p:p/16)
 filas('clindamicina',0,lambda d:50 if d<600 else 100); filas('vancomicina',0,lambda d:d/50,lambda d:d/5,lambda d:max(60,d/10))
+peso('milrinona',0,minu(200)); peso('remifentanilo',0,minu(50)); peso('cisatracurio',0,minu(2000))
+filas('furosemida',0,lambda d:d/10,lambda d:d/4,lambda d:d/2.5)
+if F['cloruro_ca']['tablas']!=F['gluconato_ca']['tablas']: err.append('calcios: tablas distintas')
 # acetilcisteína: con el peso medio de cada franja (45, 55… 110 kg) y la velocidad con el volumen añadido
 for a,b,w in zip(F['acetilcisteina']['tablas'][0]['r'],F['acetilcisteina']['tablas'][1]['r'],(45,55,65,75,85,95,105,110)):
     if a[0]!=b[0]: err.append(f'acetilcisteina: franjas {a[0]} / {b[0]}')

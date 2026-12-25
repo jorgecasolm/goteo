@@ -1,3 +1,4 @@
+# uso: python3 baja.py [fármaco…]; sin argumentos, todos
 import json,urllib.request,time,re,html,os
 from html.parser import HTMLParser
 P={ # principal primero
@@ -24,7 +25,10 @@ P={ # principal primero
 "meropenem":["72611","88778","89435"],"metronidazol":["59662","62224"],"cefepima":["78773","78772","72751"],"ceftazidima":["67007","67008","72674"],
 "cefuroxima":["62908","62907","84566"],"imipenem":["71285","72637"],"ertapenem":["02216001","83011"],"linezolid":["64106","80679"],
 "clindamicina":["63669","89847"],"gentamicina":["51885","63854"],"amikacina":["57012","63879"],"azitromicina":["64834","73962"],
-"levofloxacino":["69386","72160"],"ciprofloxacino":["62646","68095"],"aciclovir":["88775","88776","65237","85222"],"cotrimoxazol":["54920"],"cefoxitina":["63814","84252"]}
+"levofloxacino":["69386","72160"],"ciprofloxacino":["62646","68095"],"aciclovir":["88775","88776","65237","85222"],"cotrimoxazol":["54920"],"cefoxitina":["63814","84252"],
+# cuarta tanda
+"furosemida":["39968","56508","62168","68258","69097"],"cisatracurio":["76000","75987","86087"],"remifentanilo":["61489","61488","61490","76234","73024","79907"],
+"milrinona":["58849","91153"],"cloruro_ca":["49072"],"gluconato_ca":["69465"]}
 class T(HTMLParser):
     def __init__(s): super().__init__(convert_charrefs=True); s.o=[]
     def handle_starttag(s,t,a):
@@ -63,5 +67,5 @@ def uno(dn):
         if t: open(f,"w").write(t)
     meta[n]=dict(d=d,nom=m["nombre"],lab=m["labtitular"],comerc=m["comerc"],psum=m["psum"],pres=[(p["nombre"],p.get("comerc"),p.get("psum")) for p in m["presentaciones"]],doc=doc[0].get("fecha") if doc else None)
     print(d,n,m["nombre"],"| suministro:",m["psum"],"| chars:",os.path.getsize(f) if os.path.exists(f) else 0,flush=True)
-with ThreadPoolExecutor(6) as ex: list(ex.map(uno,[(d,n) for d,ns in P.items() for n in ns]))
+with ThreadPoolExecutor(6) as ex: list(ex.map(uno,[(d,n) for d,ns in P.items() if not sys.argv[1:] or d in sys.argv[1:] for n in ns]))
 json.dump(meta,open("meta.json","w"),ensure_ascii=False,indent=1)

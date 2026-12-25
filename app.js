@@ -28,7 +28,7 @@ function resultados() {
 }
 function lista() {
   v.innerHTML = `<h1>Fármacos</h1><div class="busca"><input id="q" type="search" placeholder="Buscar fármaco" aria-label="Buscar fármaco" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"></div><div id="r">${resultados()}</div>
-  <p class="soft peq" style="margin-top:28px">El color solo agrupa: violeta, vasoactivos; azul, opioides; naranja, benzodiacepinas; amarillo, hipnóticos. Puede no coincidir con las etiquetas de tu hospital. Lee siempre el nombre y la concentración.</p>`;
+  <p class="soft peq" style="margin-top:28px">El color solo agrupa: violeta, vasoactivos; azul, opioides; naranja, benzodiacepinas; amarillo, hipnóticos; rojo, relajantes musculares. Puede no coincidir con las etiquetas de tu hospital. Lee siempre el nombre y la concentración.</p>`;
   $('#q').value = q;
   $('#q').oninput = e => { q = e.target.value; $('#r').innerHTML = resultados(); };
 }
@@ -56,8 +56,10 @@ function tabla(t0) {
   const t = gira(t0);
   return `<h2>${esc(t.t)}</h2><div class="scroll" tabindex="0" role="region" aria-label="${esc(t.t)}"><table><thead>${t.u ? `<tr><th class="u" colspan="${t.c.length}">${esc(t.u)}</th></tr>` : ''}<tr>${t.c.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.r.map(r => `<tr>${r.map((c, i) => i ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div><p class="soft peq" style="margin-top:8px">${esc(t.n)}</p>`;
 }
+/* «microgramos/kg/min» baja entero de línea y solo se parte tras la barra si ni así cabe */
+const junta = s => s.replace(/microgramos\/\S+/g, u => `<span class="ud">${u.replace(/\//g, '/<wbr>')}</span>`);
 function ficha(f) {
-  const paso = (p, i) => `<li><svg aria-hidden="true"><use href="#${p.i}"/></svg><div><h3>${i + 1}. ${esc(p.t)}</h3><div class="k">${esc(p.k)}</div><p>${esc(p.d)}${ft(p.ft)}</p>${p.si || p.no ? `<div class="chips">${(p.si || []).map(s => `<span class="chip si">✓ ${esc(s)}</span>`).join('')}${(p.no || []).map(s => `<span class="chip no">✕ ${esc(s)}</span>`).join('')}</div>` : ''}${p.x ? `<p style="margin:0"><b>${esc(p.x)}</b></p>` : ''}</div></li>`;
+  const paso = (p, i) => `<li><svg aria-hidden="true"><use href="#${p.i}"/></svg><div><h3>${i + 1}. ${esc(p.t)}</h3><div class="k${p.k.includes('microgramos/kg/') ? ' largo' : ''}">${junta(esc(p.k))}</div><p>${esc(p.d)}${ft(p.ft)}</p>${p.si || p.no ? `<div class="chips">${(p.si || []).map(s => `<span class="chip si">✓ ${esc(s)}</span>`).join('')}${(p.no || []).map(s => `<span class="chip no">✕ ${esc(s)}</span>`).join('')}</div>` : ''}${p.x ? `<p style="margin:0"><b>${esc(p.x)}</b></p>` : ''}</div></li>`;
   v.innerHTML = `<button class="atras" id="at"><svg width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3L3 11l8 8"/></svg>Fármacos</button>
   <div class="cab ${f.color}${f.antag ? ' antag' : ''}"><h1>${esc(f.n)}</h1><p>${esc(f.clase)}</p><p class="con">${esc(f.pres)}</p></div>
   <div class="alerta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3L2 21h20z"/><path d="M12 10v5M12 18v.01"/></svg><span>${esc(f.alerta)}</span></div>
@@ -92,7 +94,7 @@ function anota(a, b, v, ca, cb, su) {
   if (v === 'no') { p.d = REV + 'incompatibles en Y.'; return; }
   p.cond = `${porId[a].n} ${ca} y ${min(porId[b].n)} ${cb}${su ? `, en ${SUERO[su]}` : ''}.`;
   if (solos.length) { p.v = 'duda'; p.d = `${REV}compatibles${en}, pero la ficha técnica de ${solos.join(' y la de ')} pide una vía exclusiva. Manda la ficha: usa otra luz, salvo que tu unidad tenga un protocolo.`; }
-  else if (v === 'ic') { p.v = 'con'; p.e = 'Según concentración'; p.d = `${REV}compatibles${en} y hasta las concentraciones de abajo. Si alguno va más concentrado, usa otra luz.`; }
+  else if (v === 'ic') { p.v = 'con'; p.e = 'Según concentración'; p.d = `${REV}compatibles${en && en + ' y'} hasta las concentraciones de abajo. Si alguno va más concentrado, usa otra luz.`; }
   else if (su) { p.v = 'con'; p.e = 'Solo en ' + SUERO[su]; p.d = `${REV}compatibles en Y${en}.`; }
   else p.d = REV + 'compatibles en Y.';
 }
