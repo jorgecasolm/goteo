@@ -18,7 +18,13 @@ P={ # principal primero
 "metoclopramida":["40256","78556"],"esomeprazol":["76898","66038"],"dexametasona":["67455","57036","86438"],"hidrocortisona":["28824","90505","86292"],
 "metilprednisolona":["34023","53202","71866"],"octreotida":["59559","69524"],"fenitoina":["56245","65372"],"levetiracetam":["76285","100146033"],
 "fenobarbital":["3905"],"lacosamida":["08470016","88055"],"tranexamico":["53939","90522"],"vitaminak":["27262"],"protamina":["86529"],
-"acetilcisteina":["58931"],"sugammadex":["08466001","88606"],"hidroxocobalamina":["07420002"],"oxitocina":["39393","83282"],"tiamina":["17464"]}
+"acetilcisteina":["58931"],"sugammadex":["08466001","88606"],"hidroxocobalamina":["07420002"],"oxitocina":["39393","83282"],"tiamina":["17464"],
+# tercera tanda
+"vancomicina":["85651","78671","67283"],"ceftriaxona":["62635","62637","64539"],"cefazolina":["64849","64850","86542"],"pipetazo":["71601","71824","89485"],
+"meropenem":["72611","88778","89435"],"metronidazol":["59662","62224"],"cefepima":["78773","78772","72751"],"ceftazidima":["67007","67008","72674"],
+"cefuroxima":["62908","62907","84566"],"imipenem":["71285","72637"],"ertapenem":["02216001","83011"],"linezolid":["64106","80679"],
+"clindamicina":["63669","89847"],"gentamicina":["51885","63854"],"amikacina":["57012","63879"],"azitromicina":["64834","73962"],
+"levofloxacino":["69386","72160"],"ciprofloxacino":["62646","68095"],"aciclovir":["88775","88776","65237","85222"],"cotrimoxazol":["54920"],"cefoxitina":["63814","84252"]}
 class T(HTMLParser):
     def __init__(s): super().__init__(convert_charrefs=True); s.o=[]
     def handle_starttag(s,t,a):

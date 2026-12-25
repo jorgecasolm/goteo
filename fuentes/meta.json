@@ -1258,7 +1258,7 @@
    ],
    [
     "HEPARINA SODICA ROVI 1000 UI/ml SOLUCIÓN INYECTABLE , 100 viales de 5 ml",
-    false,
+    true,
     false
    ],
    [
@@ -1278,7 +1278,7 @@
   "pres": [
    [
     "HEPARINA SODICA ROVI 5000 UI/ml SOLUCION INYECTABLE ,  100 viales de 5 ml",
-    false,
+    true,
     false
    ],
    [
@@ -1308,7 +1308,7 @@
    ],
    [
     "HEPARINA SODICA SALA 1.000 UI/ml,  100 viales de 5 ml",
-    false,
+    true,
     false
    ],
    [
@@ -2133,7 +2133,7 @@
    ],
    [
     "SOLU-MODERIN 500 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE , 50 viales + 50 viales de disolvente",
-    false,
+    true,
     false
    ]
   ],
@@ -2548,5 +2548,1125 @@
    ]
   ],
   "doc": 1530694141000
+ },
+ "85651": {
+  "d": "vancomicina",
+  "nom": "VANCOMICINA NORMON 1000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "VANCOMICINA NORMON 1000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 1 vial",
+    true,
+    false
+   ],
+   [
+    "VANCOMICINA NORMON 1000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 100 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1772148590000
+ },
+ "78671": {
+  "d": "vancomicina",
+  "nom": "VANCOMICINA MIP 1000 MG POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Mip Pharma Gmbh",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "VANCOMICINA MIP 1000 MG POLVO PARA SOLUCION PARA PERFUSION EFG , 1 vial",
+    false,
+    false
+   ],
+   [
+    "VANCOMICINA MIP 1000 MG POLVO PARA SOLUCION PARA PERFUSION EFG , 5 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1795251539000
+ },
+ "67283": {
+  "d": "vancomicina",
+  "nom": "VANCOMICINA SALA 1.000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorio Reig Jofre, S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "VANCOMICINA SALA 1.000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG  , 1 vial",
+    false,
+    false
+   ],
+   [
+    "VANCOMICINA SALA 1.000 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG  , 10 viales ",
+    true,
+    false
+   ]
+  ],
+  "doc": 1796081659000
+ },
+ "62635": {
+  "d": "ceftriaxona",
+  "nom": "CEFTRIAXONA NORMON 1000 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFTRIAXONA NORMON 1000 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PARA PERFUSION EFG, 1 vial + 1 ampolla de disolvente",
+    true,
+    false
+   ],
+   [
+    "CEFTRIAXONA NORMON 1000 MG POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE Y PARA PERFUSION EFG, 100 viales + 100 ampollas de disolvente",
+    true,
+    false
+   ]
+  ],
+  "doc": 1776119142000
+ },
+ "62637": {
+  "d": "ceftriaxona",
+  "nom": "CEFTRIAXONA NORMON 2.000 mg POLVO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFTRIAXONA NORMON 2.000 mg POLVO PARA SOLUCIÓN PARA PERFUSIÓN EFG , 1 vial",
+    false,
+    false
+   ],
+   [
+    "CEFTRIAXONA NORMON 2.000 mg POLVO PARA SOLUCIÓN PARA PERFUSIÓN EFG , 50 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1776119025000
+ },
+ "64539": {
+  "d": "ceftriaxona",
+  "nom": "CEFTRIAXONA FRESENIUS KABI 2 g POLVO PARA SOLUCIÓN PARA PERFUSIÓN EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFTRIAXONA FRESENIUS KABI 2 g POLVO PARA SOLUCIÓN PARA PERFUSIÓN EFG , 1 vial",
+    false,
+    false
+   ],
+   [
+    "CEFTRIAXONA FRESENIUS KABI 2 g POLVO PARA SOLUCIÓN PARA PERFUSIÓN EFG , 100 viales",
+    false,
+    false
+   ],
+   [
+    "CEFTRIAXONA FRESENIUS KABI 2 g POLVO PARA SOLUCIÓN PARA PERFUSIÓN EFG,10 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1710892096000
+ },
+ "64850": {
+  "d": "cefazolina",
+  "nom": "CEFAZOLINA NORMON 2 G POLVO PARA SOLUCIÓN INYECTABLE INTRAVENOSA EFG.",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFAZOLINA NORMON 2 G POLVO PARA SOLUCIÓN INYECTABLE INTRAVENOSA EFG. , 1 vial",
+    true,
+    false
+   ],
+   [
+    "CEFAZOLINA NORMON 2 G POLVO PARA SOLUCIÓN INYECTABLE INTRAVENOSA EFG. , 100 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1776118632000
+ },
+ "86542": {
+  "d": "cefazolina",
+  "nom": "CEFAZOLINA LDP LABORATORIOS TORLAN 2G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Ldp Laboratorios Torlan S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFAZOLINA LDP LABORATORIOS TORLAN 2G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 vial",
+    false,
+    false
+   ],
+   [
+    "CEFAZOLINA LDP LABORATORIOS TORLAN 2G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 100 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1775090127000
+ },
+ "64849": {
+  "d": "cefazolina",
+  "nom": "CEFAZOLINA NORMON 1 G POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE INTRAVENOSA EFG.",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFAZOLINA NORMON 1 G POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE INTRAVENOSA EFG. , 1 vial + 1 ampolla de disolvente",
+    true,
+    false
+   ],
+   [
+    "CEFAZOLINA NORMON 1 G POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE INTRAVENOSA EFG. , 100 viales + 100 ampollas de disolvente",
+    true,
+    false
+   ]
+  ],
+  "doc": 1777933291000
+ },
+ "71824": {
+  "d": "pipetazo",
+  "nom": "PIPERACILINA/TAZOBACTAM AUROVITAS 4 g/0,5 g POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Eugia Pharma (Malta) Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PIPERACILINA/TAZOBACTAM AUROVITAS 4 g/0,5 g POLVO PARA SOLUCION  PARA PERFUSION EFG , 1 vial",
+    false,
+    false
+   ],
+   [
+    "PIPERACILINA/TAZOBACTAM AUROVITAS 4 g/0,5 g POLVO PARA SOLUCION  PARA PERFUSION EFG,10 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1679615367000
+ },
+ "71601": {
+  "d": "pipetazo",
+  "nom": "PIPERACILINA/TAZOBACTAM KABI 4 g/0,5 g POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PIPERACILINA/TAZOBACTAM KABI 4 g/0,5 g POLVO PARA SOLUCION  PARA PERFUSION EFG , 10 viales",
+    true,
+    false
+   ],
+   [
+    "PIPERACILINA/TAZOBACTAM KABI 4 g/0,5 g POLVO PARA SOLUCION  PARA PERFUSION EFG , 5 viales",
+    false,
+    false
+   ]
+  ],
+  "doc": 1776208101000
+ },
+ "89485": {
+  "d": "pipetazo",
+  "nom": "PIPERACILINA/TAZOBACTAM ACCORD HEALTHCARE 4 G/0,5 G POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Accord Healthcare S.L.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "PIPERACILINA/TAZOBACTAM ACCORD HEALTHCARE 4 G/0,5 G POLVO PARA SOLUCION PARA PERFUSION EFG, 10 viales",
+    false,
+    false
+   ],
+   [
+    "PIPERACILINA/TAZOBACTAM ACCORD HEALTHCARE 4 G/0,5 G POLVO PARA SOLUCION PARA PERFUSION EFG, 50 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1740438916000
+ },
+ "72611": {
+  "d": "meropenem",
+  "nom": "MEROPENEM KABI 1000 mg POLVO PARA SOLUCION INYECTABLE O PARA PERFUSION EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MEROPENEM KABI 1000 mg POLVO PARA SOLUCION INYECTABLE O PARA PERFUSION EFG, 1 frasco de 100 ml",
+    false,
+    false
+   ],
+   [
+    "MEROPENEM KABI 1000 mg POLVO PARA SOLUCION INYECTABLE O PARA PERFUSION EFG, 1 frasco de 50 ml",
+    false,
+    false
+   ],
+   [
+    "MEROPENEM KABI 1000 mg POLVO PARA SOLUCION INYECTABLE O PARA PERFUSION EFG, 1 vial de 20 ml",
+    false,
+    false
+   ],
+   [
+    "MEROPENEM KABI 1000 mg POLVO PARA SOLUCION INYECTABLE O PARA PERFUSION EFG, 10 frascos de 100 ml",
+    false,
+    false
+   ],
+   [
+    "MEROPENEM KABI 1000 mg POLVO PARA SOLUCION INYECTABLE O PARA PERFUSION EFG, 10 frascos de 50 ml",
+    false,
+    false
+   ],
+   [
+    "MEROPENEM KABI 1000 mg POLVO PARA SOLUCION INYECTABLE O PARA PERFUSION EFG, 10 viales de 20 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1786747416000
+ },
+ "88778": {
+  "d": "meropenem",
+  "nom": "MEROPENEM QILU 1G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Qilu Pharma Spain S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MEROPENEM QILU 1G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 vial de 30 ml",
+    false,
+    false
+   ],
+   [
+    "MEROPENEM QILU 1G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 viales de 30 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1783376138000
+ },
+ "62224": {
+  "d": "metronidazol",
+  "nom": "METRONIDAZOL NORMON 5 MG/ML SOLUCIÓN PARA PERFUSIÓN EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "METRONIDAZOL NORMON 5 MG/ML SOLUCIÓN PARA PERFUSIÓN EFG , 20 bolsas de 300 ml",
+    true,
+    false
+   ],
+   [
+    "METRONIDAZOL NORMON 5 MG/ML SOLUCIÓN PARA PERFUSIÓN EFG , 50 bolsas de 100 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1769728780000
+ },
+ "89435": {
+  "d": "meropenem",
+  "nom": "MEROPENEM AUROVIT 2.000 MG POLVO PARA SOLUCION PARA PERFUSION",
+  "lab": "Eugia Pharma (Malta) Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MEROPENEM AUROVIT 2.000 MG POLVO PARA SOLUCION PARA PERFUSION, 6 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1761953028000
+ },
+ "59662": {
+  "d": "metronidazol",
+  "nom": "METRONIDAZOL B.BRAUN 5 MG/ML SOLUCIÓN PARA PERFUSIÓN",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "METRONIDAZOL B.BRAUN 5 MG/ML SOLUCIÓN PARA PERFUSIÓN , 1 frasco de 100 ml",
+    false,
+    false
+   ],
+   [
+    "METRONIDAZOL B.BRAUN 5 MG/ML SOLUCIÓN PARA PERFUSIÓN , 1 frasco de 300 ml",
+    false,
+    false
+   ],
+   [
+    "METRONIDAZOL B.BRAUN 5 MG/ML SOLUCIÓN PARA PERFUSIÓN , 20 frascos de 100 ml",
+    true,
+    false
+   ],
+   [
+    "METRONIDAZOL B.BRAUN 5 MG/ML SOLUCIÓN PARA PERFUSIÓN , 20 frascos de 300 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1748384343000
+ },
+ "78773": {
+  "d": "cefepima",
+  "nom": "CEFEPIMA NORMON 1 G POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PEFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFEPIMA NORMON 1 G POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PEFUSION EFG , 1 vial  y 1 ampolla",
+    false,
+    false
+   ],
+   [
+    "CEFEPIMA NORMON 1 G POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PEFUSION EFG , 50 viales y 50 ampollas",
+    true,
+    false
+   ]
+  ],
+  "doc": 1614904384000
+ },
+ "78772": {
+  "d": "cefepima",
+  "nom": "CEFEPIMA NORMON 2 G POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFEPIMA NORMON 2 G POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION  EFG , 1 vial y 1 ampolla",
+    false,
+    false
+   ],
+   [
+    "CEFEPIMA NORMON 2 G POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE Y PARA PERFUSION  EFG , 50 viales y 50 ampollas",
+    true,
+    false
+   ]
+  ],
+  "doc": 1614904416000
+ },
+ "72751": {
+  "d": "cefepima",
+  "nom": "CEFEPIMA KABI 2G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFEPIMA KABI 2G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG , 10 viales de 20 ml (Tipo II o III)",
+    true,
+    false
+   ]
+  ],
+  "doc": 1495663466000
+ },
+ "67007": {
+  "d": "ceftazidima",
+  "nom": "CEFTAZIDIMA NORMON 1 g POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFTAZIDIMA NORMON 1 g POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG, 1 vial + 1 ampolla de disolvente",
+    true,
+    false
+   ],
+   [
+    "CEFTAZIDIMA NORMON 1 g POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG, 50 viales + 50 ampollas de disolvente",
+    true,
+    false
+   ]
+  ],
+  "doc": 1731108844000
+ },
+ "72674": {
+  "d": "ceftazidima",
+  "nom": "CEFTAZIDIMA KABI 2 g POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFTAZIDIMA KABI 2 g POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG 1 frasco",
+    false,
+    false
+   ],
+   [
+    "CEFTAZIDIMA KABI 2 g POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG 10 frascos",
+    true,
+    false
+   ]
+  ],
+  "doc": 1740785043000
+ },
+ "67008": {
+  "d": "ceftazidima",
+  "nom": "CEFTAZIDIMA NORMON 2 g POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFTAZIDIMA NORMON 2 g POLVO PARA SOLUCION PARA PERFUSION EFG , 1 vial",
+    false,
+    false
+   ],
+   [
+    "CEFTAZIDIMA NORMON 2 g POLVO PARA SOLUCION PARA PERFUSION EFG , 50 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1731108762000
+ },
+ "62908": {
+  "d": "cefuroxima",
+  "nom": "CEFUROXIMA NORMON 750 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFUROXIMA NORMON 750 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG , 1 vial + 1 ampolla de disolvente",
+    true,
+    false
+   ],
+   [
+    "CEFUROXIMA NORMON 750 mg POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE EFG , 100 viales + 100 ampollas de disolvente",
+    true,
+    false
+   ]
+  ],
+  "doc": 1689375837000
+ },
+ "62907": {
+  "d": "cefuroxima",
+  "nom": "CEFUROXIMA NORMON 1500 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFUROXIMA NORMON 1500 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION  EFG , 1 vial",
+    false,
+    false
+   ],
+   [
+    "CEFUROXIMA NORMON 1500 mg POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION  EFG , 50 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1689375785000
+ },
+ "84566": {
+  "d": "cefuroxima",
+  "nom": "ZANETIN 1500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Medochemie Iberia S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ZANETIN 1500 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1764804899000
+ },
+ "71285": {
+  "d": "imipenem",
+  "nom": "IMIPENEM/CILASTATINA KABI 500 mg/500 mg POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "IMIPENEM/CILASTATINA KABI 500 mg/500 mg POLVO PARA SOLUCION PARA PERFUSION EFG , 10 frascos",
+    false,
+    false
+   ],
+   [
+    "IMIPENEM/CILASTATINA KABI 500 mg/500 mg POLVO PARA SOLUCION PARA PERFUSION EFG , 10 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1769555287000
+ },
+ "72637": {
+  "d": "imipenem",
+  "nom": "IMIPENEM/CILASTATINA AUROVITAS 500 mg/500 mg POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Eugia Pharma (Malta) Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "IMIPENEM/CILASTATINA AUROVITAS 500 mg/500 mg POLVO PARA SOLUCION PARA PERFUSION EFG , 1 vial",
+    false,
+    false
+   ],
+   [
+    "IMIPENEM/CILASTATINA AUROVITAS 500 mg/500 mg POLVO PARA SOLUCION PARA PERFUSION EFG , 10 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1679701535000
+ },
+ "02216001": {
+  "d": "ertapenem",
+  "nom": "INVANZ 1 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Merck Sharp & Dohme B.V.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "INVANZ 1 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial",
+    true,
+    false
+   ]
+  ],
+  "doc": null
+ },
+ "83011": {
+  "d": "ertapenem",
+  "nom": "ERTAPENEM AUROVITAS 1 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Eugia Pharma (Malta) Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ERTAPENEM AUROVITAS 1 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 1 vial",
+    true,
+    false
+   ],
+   [
+    "ERTAPENEM AUROVITAS 1 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 10 viales",
+    false,
+    false
+   ]
+  ],
+  "doc": 1779747126000
+ },
+ "64106": {
+  "d": "linezolid",
+  "nom": "ZYVOXID 2 mg/ml SOLUCION PARA PERFUSION",
+  "lab": "Pfizer S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ZYVOXID 2 mg/ml SOLUCION PARA PERFUSION , 10 bolsas de 300 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1795477810000
+ },
+ "63669": {
+  "d": "clindamicina",
+  "nom": "CLINDAMICINA NORMON 600 mg/4 ml SOLUCION INYECTABLE EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CLINDAMICINA NORMON 600 mg/4 ml SOLUCION INYECTABLE EFG , 1 vial de 4 ml",
+    true,
+    false
+   ],
+   [
+    "CLINDAMICINA NORMON 600 mg/4 ml SOLUCION INYECTABLE EFG , 100 viales de 4 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1686091032000
+ },
+ "80679": {
+  "d": "linezolid",
+  "nom": "LINEZOLID NORMON 2 MG/ML SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "LINEZOLID NORMON 2 MG/ML SOLUCION PARA PERFUSION EFG , 10 bolsas de 300 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1784069743000
+ },
+ "89847": {
+  "d": "clindamicina",
+  "nom": "CLINDAMICINA KALCEKS 150 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Kalceks As",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CLINDAMICINA KALCEKS 150 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 ampolla de 2 ml ",
+    false,
+    false
+   ],
+   [
+    "CLINDAMICINA KALCEKS 150 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 ampolla de 4 ml",
+    false,
+    false
+   ],
+   [
+    "CLINDAMICINA KALCEKS 150 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 ampollas de 2 ml ",
+    true,
+    false
+   ],
+   [
+    "CLINDAMICINA KALCEKS 150 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 ampollas de 4 ml ",
+    true,
+    false
+   ]
+  ],
+  "doc": 1727679550000
+ },
+ "51885": {
+  "d": "gentamicina",
+  "nom": "GENTA GOBENS 40 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "GENTA GOBENS 40 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION, 1 vial de 2 ml",
+    true,
+    false
+   ],
+   [
+    "GENTA GOBENS 40 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION, 100 viales de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1710375301000
+ },
+ "63854": {
+  "d": "gentamicina",
+  "nom": "GENTAMICINA BRAUN 3 MG/ML SOLUCION PARA PERFUSION",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "GENTAMICINA BRAUN 3 MG/ML SOLUCION PARA PERFUSION, 1 frasco de 100 ml",
+    false,
+    false
+   ],
+   [
+    "GENTAMICINA BRAUN 3 MG/ML SOLUCION PARA PERFUSION, 1 frasco de 80 ml",
+    false,
+    false
+   ],
+   [
+    "GENTAMICINA BRAUN 3 MG/ML SOLUCION PARA PERFUSION, 20 frascos de 100 ml",
+    false,
+    false
+   ],
+   [
+    "GENTAMICINA BRAUN 3 MG/ML SOLUCION PARA PERFUSION, 20 frascos de 80 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1729548604000
+ },
+ "57012": {
+  "d": "amikacina",
+  "nom": "AMIKACINA NORMON 500 MG/2 ML SOLUCION INYECTABLE Y PARA PERFUSIÓN EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "AMIKACINA NORMON 500 MG/2 ML SOLUCION INYECTABLE Y PARA PERFUSIÓN EFG , 1 vial de 2 ml",
+    true,
+    false
+   ],
+   [
+    "AMIKACINA NORMON 500 MG/2 ML SOLUCION INYECTABLE Y PARA PERFUSIÓN EFG , 50 viales de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1686006600000
+ },
+ "63879": {
+  "d": "amikacina",
+  "nom": "AMICACINA B BRAUN 5 MG/ML SOLUCION PARA PERFUSION INTRAVENOSA",
+  "lab": "B Braun Medical S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "AMICACINA B BRAUN 5 MG/ML SOLUCION PARA PERFUSION INTRAVENOSA , 1 frasco de 100 ml",
+    false,
+    false
+   ],
+   [
+    "AMICACINA B BRAUN 5 MG/ML SOLUCION PARA PERFUSION INTRAVENOSA , 20 frascos de 100 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1762557077000
+ },
+ "73962": {
+  "d": "azitromicina",
+  "nom": "AZITROMICINA ALTAN 500 mg POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Altan Pharmaceuticals S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "AZITROMICINA ALTAN 500 mg POLVO PARA SOLUCION PARA PERFUSION EFG  , 1 vial",
+    false,
+    false
+   ],
+   [
+    "AZITROMICINA ALTAN 500 mg POLVO PARA SOLUCION PARA PERFUSION EFG, 5 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1775773194000
+ },
+ "64834": {
+  "d": "azitromicina",
+  "nom": "ZITROMAX 500 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Pfizer S.L.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ZITROMAX 500 mg POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial",
+    true,
+    false
+   ]
+  ],
+  "doc": 1789597070000
+ },
+ "69386": {
+  "d": "levofloxacino",
+  "nom": "LEVOFLOXACINO NORMON 5 mg/ml SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "LEVOFLOXACINO NORMON 5 mg/ml SOLUCION PARA PERFUSION  EFG , 1 bolsa de 100 ml",
+    false,
+    false
+   ],
+   [
+    "LEVOFLOXACINO NORMON 5 mg/ml SOLUCION PARA PERFUSION  EFG , 20 bolsas de 100 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1743658883000
+ },
+ "72160": {
+  "d": "levofloxacino",
+  "nom": "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG , 1 frasco de 50 ml",
+    false,
+    false
+   ],
+   [
+    "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG , 25 frascos de 100 ml",
+    false,
+    false
+   ],
+   [
+    "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG , 25 frascos de 50 ml",
+    false,
+    false
+   ],
+   [
+    "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG 1 frasco de 100 ml",
+    false,
+    false
+   ],
+   [
+    "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG 20 bolsas de 100 ml",
+    false,
+    false
+   ],
+   [
+    "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG 20 bolsas de 50 ml",
+    false,
+    false
+   ],
+   [
+    "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG,20 frascos de 100 ml",
+    true,
+    false
+   ],
+   [
+    "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG,20 frascos de 50 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1793143980000
+ },
+ "62646": {
+  "d": "ciprofloxacino",
+  "nom": "CIPROFLOXACINO NORMON 2 mg/ml SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CIPROFLOXACINO NORMON 2 mg/ml SOLUCION PARA PERFUSION EFG , 20 bolsas de 200 ml",
+    true,
+    false
+   ],
+   [
+    "CIPROFLOXACINO NORMON 2 mg/ml SOLUCION PARA PERFUSION EFG , 50 bolsas de 100 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1790895577000
+ },
+ "88775": {
+  "d": "aciclovir",
+  "nom": "ACICLOVIR NORIDEM 250 MG POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Noridem Enterprises Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ACICLOVIR NORIDEM 250 MG POLVO PARA SOLUCION PARA PERFUSION EFG, 5 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1789425793000
+ },
+ "88776": {
+  "d": "aciclovir",
+  "nom": "ACICLOVIR NORIDEM 500 MG POLVO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Noridem Enterprises Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ACICLOVIR NORIDEM 500 MG POLVO PARA SOLUCION PARA PERFUSION EFG, 5 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1789425847000
+ },
+ "68095": {
+  "d": "ciprofloxacino",
+  "nom": "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG",
+  "lab": "Fresenius Kabi España, S.A.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 1 x 100 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 1 x 100 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 1 x 200 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 1 x 50 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 1x 200 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 10 x 100 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 10 x 200 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 20 x 100 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 20 x 100 ml",
+    true,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 20 x 200 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 20 x 200 ml",
+    true,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 25 x 100 ml",
+    false,
+    false
+   ],
+   [
+    "CIPROFLOXACINO KABI 2 MG/ML SOLUCION PARA PERFUSION EFG, 25 x 50 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1752879077000
+ },
+ "65237": {
+  "d": "aciclovir",
+  "nom": "ACICLOVIR TEDEC 25 mg/ml SOLUCION PARA PERFUSION EFG",
+  "lab": "Meiji Pharma Spain S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ACICLOVIR TEDEC 25 mg/ml SOLUCION PARA PERFUSION EFG , 5 ampollas de 10 ml",
+    false,
+    false
+   ],
+   [
+    "ACICLOVIR TEDEC 25 mg/ml SOLUCION PARA PERFUSION EFG , 50 ampollas de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1744841245000
+ },
+ "85222": {
+  "d": "aciclovir",
+  "nom": "ACICLOVIR ACCORD 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Accord Healthcare S.L.U.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ACICLOVIR ACCORD 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial de 10 ml",
+    false,
+    false
+   ],
+   [
+    "ACICLOVIR ACCORD 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial de 20 ml",
+    false,
+    false
+   ],
+   [
+    "ACICLOVIR ACCORD 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial de 40 ml",
+    false,
+    false
+   ],
+   [
+    "ACICLOVIR ACCORD 25 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 10 viales de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1748643346000
+ },
+ "54920": {
+  "d": "cotrimoxazol",
+  "nom": "SOLTRIM 160MG/ 800MG POLVO Y SOLUCION PARA SOLUCION INYECTABLE",
+  "lab": "Almirall S.A.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "SOLTRIM 160MG/ 800MG POLVO Y SOLUCION PARA SOLUCION INYECTABLE , 5 viales + 5 ampollas",
+    true,
+    true
+   ]
+  ],
+  "doc": 1771546509000
+ },
+ "63814": {
+  "d": "cefoxitina",
+  "nom": "CEFOXITINA NORMON 1 g polvo y disolvente para solución inyectable y para perfusión EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFOXITINA NORMON 1 g polvo y disolvente para solución inyectable y para perfusión EFG , 1 vial + 1 ampolla de disolvente",
+    true,
+    false
+   ],
+   [
+    "CEFOXITINA NORMON 1 g polvo y disolvente para solución inyectable y para perfusión EFG , 100 viales + 100 ampollas de disolvente",
+    true,
+    false
+   ]
+  ],
+  "doc": 1658990732000
+ },
+ "84252": {
+  "d": "cefoxitina",
+  "nom": "CEFOXITINA LDP LABORATORIOS TORLAN 2 G POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG",
+  "lab": "Ldp Laboratorios Torlan S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "CEFOXITINA LDP LABORATORIOS TORLAN 2 G  POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 1 vial",
+    false,
+    false
+   ],
+   [
+    "CEFOXITINA LDP LABORATORIOS TORLAN 2 G  POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 viales",
+    true,
+    false
+   ]
+  ],
+  "doc": 1560169740000
  }
 }

@@ -111,6 +111,9 @@ filas('lacosamida',0,lambda d:d/10,lambda d:d/10*4,lambda d:d/10*2); filas('feno
 filas('protamina',0,lambda u:u/140,lambda u:u/1400); filas('hidroxocobalamina',0,lambda p:.07*p,lambda p:2.8*p); peso('sugammadex',0,lambda p,d:p*d/100)
 filas('vitaminak',0,lambda d:d/10); filas('octreotida',0,lambda d:d/500*60,lambda d:500/d); peso('manitol',0,lambda p,d:p*d*5); filas('albumina',0,lambda g:g*5,lambda g:g*20)
 filas('esomeprazol',0,lambda d:d/.8,lambda d:80/d); filas('dexametasona',0,lambda d:d/4,lambda d:d/8); filas('oxitocina',0,lambda d:d*6)
+filas('aciclovir',0,lambda p:10*p,lambda p:.4*p,lambda p:-(-10*p//500)); filas('amikacina',0,lambda p:15*p,lambda p:.06*p)
+filas('azitromicina',0,lambda v:500/v); filas('gentamicina',0,lambda p:5*p,lambda p:p/8,lambda p:p/16)
+filas('clindamicina',0,lambda d:50 if d<600 else 100); filas('vancomicina',0,lambda d:d/50,lambda d:d/5,lambda d:max(60,d/10))
 # acetilcisteína: con el peso medio de cada franja (45, 55… 110 kg) y la velocidad con el volumen añadido
 for a,b,w in zip(F['acetilcisteina']['tablas'][0]['r'],F['acetilcisteina']['tablas'][1]['r'],(45,55,65,75,85,95,105,110)):
     if a[0]!=b[0]: err.append(f'acetilcisteina: franjas {a[0]} / {b[0]}')
