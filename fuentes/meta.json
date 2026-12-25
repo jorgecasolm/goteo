@@ -3998,5 +3998,275 @@
    ]
   ],
   "doc": 1558650768000
+ },
+ "84988": {
+  "d": "fenilefrina",
+  "nom": "FENILEFRINA ALTAN 0,1 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Altan Pharmaceuticals Sa",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FENILEFRINA ALTAN 0,1 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION, 10 bolsas de 100 ml (Bolsa Poliolefina libre de PVC + Sobrebolsa de Al)",
+    false,
+    false
+   ],
+   [
+    "FENILEFRINA ALTAN 0,1 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION, 10 bolsas de 100 ml (Bolsa PP + Sobrebolsa de Al)",
+    true,
+    false
+   ]
+  ],
+  "doc": 1647995126000
+ },
+ "70638": {
+  "d": "fenilefrina",
+  "nom": "HIDROCLORURO DE FENILEFRINA ALTAN 10 mg/ml SOLUCION INYECTABLE",
+  "lab": "Altan Pharmaceuticals Sa",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "HIDROCLORURO DE FENILEFRINA ALTAN 10 mg/ml SOLUCION INYECTABLE , 10 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1760654371000
+ },
+ "80352": {
+  "d": "fenilefrina",
+  "nom": "FENILEFRINA AGUETTANT 50 MICROGRAMOS/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+  "lab": "Laboratoire Aguettant",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FENILEFRINA AGUETTANT 50 MICROGRAMOS/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA , 1 jeringa de 10 ml",
+    false,
+    false
+   ],
+   [
+    "FENILEFRINA AGUETTANT 50 MICROGRAMOS/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA , 10 jeringas de 10 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1603233674000
+ },
+ "47131": {
+  "d": "isoprenalina",
+  "nom": "ALEUDRINA 0,2 mg/ml SOLUCIÓN INYECTABLE",
+  "lab": "Laboratorio Reig Jofre, S.A.",
+  "comerc": true,
+  "psum": true,
+  "pres": [
+   [
+    "ALEUDRINA 0,2 mg/ml SOLUCIÓN INYECTABLE, 6 ampollas de 1 ml",
+    true,
+    true
+   ]
+  ],
+  "doc": 1465797833000
+ },
+ "85084": {
+  "d": "fenilefrina",
+  "nom": "FENILEFRINA AGUETTANT 100 MICROGRAMOS/ML SOLUCION INYECTABLE Y PARA PERFUSION",
+  "lab": "Laboratoire Aguettant",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "FENILEFRINA AGUETTANT 100 MICROGRAMOS/ML SOLUCION INYECTABLE Y PARA PERFUSION, 10 viales de 20 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1642121735000
+ },
+ "74548": {
+  "d": "argatroban",
+  "nom": "ARGANOVA 100 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "lab": "Ethypharm",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "ARGANOVA 100 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION , 1 vial de 2,5 ml",
+    true,
+    false
+   ],
+   [
+    "ARGANOVA 100 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION , 6 viales de 2,5 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1738624407000
+ },
+ "91715": {
+  "d": "isoprenalina",
+  "nom": "ISOPRENALINA OWLPHARMA 0,2 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Owlpharma Consulting Lda.",
+  "comerc": false,
+  "psum": false,
+  "pres": [
+   [
+    "ISOPRENALINA OWLPHARMA 0,2 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 5 ampollas de 1 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1793799024000
+ },
+ "91119": {
+  "d": "isoprenalina",
+  "nom": "ALEUDRINA 0,2 MG/ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN",
+  "lab": "Laboratorio Reig Jofre, S.A.",
+  "comerc": false,
+  "psum": false,
+  "pres": [
+   [
+    "ALEUDRINA 0,2 MG/ML CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN, 6 ampollas de 1 ml",
+    false,
+    false
+   ]
+  ],
+  "doc": 1785794891000
+ },
+ "17128": {
+  "d": "metadona",
+  "nom": "METASEDIN 10 MG/ML SOLUCIÓN INYECTABLE",
+  "lab": "Esteve Pharmaceuticals S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "METASEDIN 10 MG/ML SOLUCIÓN INYECTABLE, 12 ampollas de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1778106506000
+ },
+ "89777": {
+  "d": "isoprenalina",
+  "nom": "LABRYCOR 0,2 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Macure Healthcare Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "LABRYCOR 0,2 MG/ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 5 viales de 1 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1796426989000
+ },
+ "69157": {
+  "d": "somatostatina",
+  "nom": "SOMATOSTATINA NORMON 6 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SOMATOSTATINA NORMON 6 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG, 1 vial + 1 ampolla de disolvente",
+    true,
+    false
+   ]
+  ],
+  "doc": 1665701539000
+ },
+ "69159": {
+  "d": "somatostatina",
+  "nom": "SOMATOSTATINA NORMON 3 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SOMATOSTATINA NORMON 3 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG, 1 vial + 1 ampolla de disolvente",
+    true,
+    false
+   ],
+   [
+    "SOMATOSTATINA NORMON 3 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG, 25 viales + 25 ampollas de disolvente",
+    false,
+    false
+   ]
+  ],
+  "doc": 1665701598000
+ },
+ "63672": {
+  "d": "somatostatina",
+  "nom": "SOMATOSTATINA GP PHARM 3 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Gp Pharm S.A.",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "SOMATOSTATINA GP PHARM 3 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG , 1 vial + 1 ampolla de disolvente",
+    false,
+    false
+   ],
+   [
+    "SOMATOSTATINA GP PHARM 3 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG , 25 viales + 25 ampollas de disolvente",
+    true,
+    false
+   ]
+  ],
+  "doc": 1752531155000
+ },
+ "69158": {
+  "d": "somatostatina",
+  "nom": "SOMATOSTATINA NORMON 0,25 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+  "lab": "Laboratorios Normon S.A.",
+  "comerc": false,
+  "psum": false,
+  "pres": [
+   [
+    "SOMATOSTATINA NORMON 0,25 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG, 1 vial + 1 ampolla de disolvente",
+    false,
+    false
+   ],
+   [
+    "SOMATOSTATINA NORMON 0,25 mg POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG, 25 viales + 25 ampollas de disolvente",
+    false,
+    false
+   ]
+  ],
+  "doc": 1584486291000
+ },
+ "60163": {
+  "d": "somatostatina",
+  "nom": "SOMATOSTATINA EUMEDICA 250 mcg 1 VIAL POLVO LIOFILIZADO + 1 AMPOLLA DE DISOLVENTE DE 1 ml",
+  "lab": "Eumedica.",
+  "comerc": false,
+  "psum": false,
+  "pres": [
+   [
+    "SOMATOSTATINA EUMEDICA 250 mcg 1 VIAL POLVO LIOFILIZADO + 1 AMPOLLA DE DISOLVENTE DE 1 ml , 1 vial + 1 ampolla de disolvente",
+    false,
+    false
+   ]
+  ],
+  "doc": 1272792517000
+ },
+ "39784": {
+  "d": "verapamilo",
+  "nom": "MANIDON 2,5 mg/ml SOLUCION INYECTABLE",
+  "lab": "Viatris Healthcare Limited",
+  "comerc": true,
+  "psum": false,
+  "pres": [
+   [
+    "MANIDON 2,5 mg/ml SOLUCION  INYECTABLE , 5 ampollas de 2 ml",
+    true,
+    false
+   ]
+  ],
+  "doc": 1719267242000
  }
 }

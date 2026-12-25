@@ -23,8 +23,9 @@ const etiqueta = f => `<li><a class="etq ${f.color}${f.antag ? ' antag' : ''}" h
 function resultados() {
   const t = llano(q.trim());
   const ok = F.filter(f => !t || llano([f.n, f.alt, f.clase].join(' ')).includes(t));
-  if (!ok.length) return `<p style="margin-top:20px"><b>«${esc(q)}» no está en la app.</b></p><p class="soft">Esta versión tiene ${F.length} fármacos. Para cualquier otro, consulta la ficha técnica en CIMA o llama a farmacia.</p>`;
-  return D.grupos.map(g => { const l = ok.filter(f => f.g === g.id); return l.length ? `<h2>${esc(g.n)}</h2><ul class="lista">${l.map(etiqueta).join('')}</ul>` : ''; }).join('');
+  const sin = t.length < 3 ? '' : D.sinFicha.filter(x => llano(x.n + ' ' + x.alt).includes(t)).map(x => `<p style="margin-top:20px"><b>${esc(x.n)}: sin inyectable en CIMA.</b></p><p class="soft">${esc(x.t)} Sin esa ficha técnica, la app no puede darte la preparación. Si lo tenéis en la unidad, pide las instrucciones a farmacia.</p>`).join('');
+  if (!ok.length) return sin || `<p style="margin-top:20px"><b>«${esc(q)}» no está en la app.</b></p><p class="soft">Esta versión tiene ${F.length} fármacos. Para cualquier otro, consulta la ficha técnica en CIMA o llama a farmacia.</p>`;
+  return sin + D.grupos.map(g => { const l = ok.filter(f => f.g === g.id); return l.length ? `<h2>${esc(g.n)}</h2><ul class="lista">${l.map(etiqueta).join('')}</ul>` : ''; }).join('');
 }
 function lista() {
   v.innerHTML = `<h1>Fármacos</h1><div class="busca"><input id="q" type="search" placeholder="Buscar fármaco" aria-label="Buscar fármaco" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"></div><div id="r">${resultados()}</div>
@@ -85,15 +86,19 @@ const VER = {no: ['✕', 'Incompatibles'], si: ['✓', 'Compatibles en Y'], con:
 const rot = p => `${VER[p.v][0]} ${p.e || VER[p.v][1]}`;
 const clave = (a, b) => [a, b].sort().join('|');
 const PARES = {};
-/* Primero, la revisión del Hospital Clínic (D.rev). Si la ficha técnica pide vía exclusiva (y.solo), lo compatible pasa a dato contradictorio. */
+/* Primero, la revisión del Hospital Clínic (D.rev). Si no coincide con la ficha técnica, manda la ficha:
+   y.solo, vía exclusiva o no IV; y.parte, depende de la presentación. */
 const min = s => s[0].toLowerCase() + s.slice(1), REV = 'La revisión del Hospital Clínic los da ';
+const citaY = f => { const o = (f.fuente.otras || []).find(o => f.y.ft.startsWith(o.k)); return `${(o || f.fuente).nom} (reg. ${(o || f.fuente).reg}), FT ${o ? f.y.ft.slice(o.k.length).trim() : f.y.ft}`; };
+const soloY = s => s.y.por ? s.y.t : `${s.n} necesita una vía exclusiva. ${s.y.t}`;
 const SUERO = {g: 'suero glucosado', f: 'suero fisiológico'};
 function anota(a, b, v, ca, cb, su) {
-  const solos = [a, b].map(i => porId[i]).filter(f => f.y?.solo).map(f => min(f.n)), en = su ? ` solo en ${SUERO[su]}` : '';
+  const [solo, parte] = ['solo', 'parte'].map(k => [a, b].map(i => porId[i]).find(f => f.y?.[k])), en = su ? ` solo en ${SUERO[su]}` : '';
   const p = PARES[clave(a, b)] = {a, b, v, s: D.rev.s};
   if (v === 'no') { p.d = REV + 'incompatibles en Y.'; return; }
+  if (solo) { Object.assign(p, {v: 'no', e: solo.y.e || 'Vía exclusiva', solo, s: citaY(solo), rev: true, d: `${soloY(solo)} ${REV}compatibles${en}, pero manda la ficha${solo.y.por ? '' : ': usa otra luz'}.`}); return; }
   p.cond = `${porId[a].n} ${ca} y ${min(porId[b].n)} ${cb}${su ? `, en ${SUERO[su]}` : ''}.`;
-  if (solos.length) { p.v = 'duda'; p.d = `${REV}compatibles${en}, pero la ficha técnica de ${solos.join(' y la de ')} pide una vía exclusiva. Manda la ficha: usa otra luz, salvo que tu unidad tenga un protocolo.`; }
+  if (parte) { p.v = 'con'; p.e = parte.y.e; p.d = `${REV}compatibles en Y${en}. ${parte.y.parte}`; }
   else if (v === 'ic') { p.v = 'con'; p.e = 'Según concentración'; p.d = `${REV}compatibles${en && en + ' y'} hasta las concentraciones de abajo. Si alguno va más concentrado, usa otra luz.`; }
   else if (su) { p.v = 'con'; p.e = 'Solo en ' + SUERO[su]; p.d = `${REV}compatibles en Y${en}.`; }
   else p.d = REV + 'compatibles en Y.';
@@ -102,9 +107,8 @@ for (const [k, v, su] of [['c', 'si'], ['g', 'si', 'g'], ['i', 'no']]) for (cons
 for (const [a, ca, b, cb, su] of D.rev.ic) anota(a, b, 'ic', ca, cb, su);
 /* Después, las fichas técnicas, que mandan. Si la revisión recoge la misma pareja, se cita también. */
 for (const p of D.pares) { const k = clave(p.a, p.b), r = PARES[k]; PARES[k] = {...p, cond: p.cond || (p.v === 'si' && r?.cond), rev: !!r}; }
-/* sin pareja anotada, los fármacos de vía exclusiva (y.solo) son incompatibles con cualquiera */
-const citaY = f => { const o = (f.fuente.otras || []).find(o => f.y.ft.startsWith(o.k)); return `${(o || f.fuente).nom} (reg. ${(o || f.fuente).reg}), FT ${o ? f.y.ft.slice(o.k.length).trim() : f.y.ft}`; };
-const par = (a, b) => { const p = PARES[clave(a, b)], s = [a, b].map(i => porId[i]).find(f => f.y?.solo); return p || (s && {a, b, v: 'no', solo: s, d: `${s.n} necesita una vía exclusiva. ${s.y.t}`, s: citaY(s)}); };
+/* sin pareja anotada, los fármacos con y.solo no van con ninguno */
+const par = (a, b) => { const p = PARES[clave(a, b)], s = [a, b].map(i => porId[i]).find(f => f.y?.solo); return p || (s && {a, b, v: 'no', e: s.y.e || 'Vía exclusiva', solo: s, d: soloY(s), s: citaY(s)}); };
 function resY() {
   if (!ya && !yb) return `<div class="res"><p>Elige los dos fármacos que quieres pasar por la misma vía.</p></div>`;
   if (ya && yb) {
@@ -127,7 +131,7 @@ function enY() {
   v.innerHTML = `<h1>¿Van juntos en Y?</h1><div class="ye">${sel('ya', ya, 'Por una rama')}${sel('yb', yb, 'Por la otra')}</div>
   <svg class="tubo" viewBox="0 0 360 92" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-width="9"><path vector-effect="non-scaling-stroke" d="M88 0v14c0 26 92 20 92 48" stroke="${c(ya)}"/><path vector-effect="non-scaling-stroke" d="M272 0v14c0 26-92 20-92 48" stroke="${c(yb)}"/><path vector-effect="non-scaling-stroke" d="M180 58v34" stroke="${fin}" stroke-width="13"/></svg>
   <div id="ry" aria-live="polite">${resY()}</div>
-  <h2>Antes de conectar</h2><p>«Compatible en Y» vale solo para las concentraciones y sueros que se probaron. No significa que se puedan mezclar en la misma bolsa o jeringa.</p><p>Los estudios probaron los fármacos de dos en dos y a partes iguales. Con un tercero en la misma vía, el dato ya no sirve.</p><p>No pongas bolos por la vía de un vasoactivo: empujas de golpe lo que queda en el sistema.</p>`;
+  <h2>Antes de conectar</h2><p>«Compatible en Y» vale solo para las concentraciones y sueros que se probaron. No significa que se puedan mezclar en la misma bolsa o jeringa.</p><p>Si la ficha técnica y la revisión del Hospital Clínic no coinciden, manda la ficha.</p><p>Los estudios probaron los fármacos de dos en dos y a partes iguales. Con un tercero en la misma vía, el dato ya no sirve.</p><p>No pongas bolos por la vía de un vasoactivo: empujas de golpe lo que queda en el sistema.</p>`;
   $('#ya').onchange = e => { ya = e.target.value; enY(); };
   $('#yb').onchange = e => { yb = e.target.value; enY(); };
   v.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { if (ya) yb = b.dataset.o; else ya = b.dataset.o; enY(); scrollTo(0, 0); });

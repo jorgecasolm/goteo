@@ -28,7 +28,10 @@ P={ # principal primero
 "levofloxacino":["69386","72160"],"ciprofloxacino":["62646","68095"],"aciclovir":["88775","88776","65237","85222"],"cotrimoxazol":["54920"],"cefoxitina":["63814","84252"],
 # cuarta tanda
 "furosemida":["39968","56508","62168","68258","69097"],"cisatracurio":["76000","75987","86087"],"remifentanilo":["61489","61488","61490","76234","73024","79907"],
-"milrinona":["58849","91153"],"cloruro_ca":["49072"],"gluconato_ca":["69465"]}
+"milrinona":["58849","91153"],"cloruro_ca":["49072"],"gluconato_ca":["69465"],
+# quinta tanda (clonidina, diltiazem y vecuronio no tienen presentación inyectable en CIMA)
+"argatroban":["74548"],"fenilefrina":["85084","84988","70638","80352"],"isoprenalina":["47131","89777","91119","91715"],
+"metadona":["17128"],"somatostatina":["69159","69157","63672","69158","60163"],"verapamilo":["39784"]}
 class T(HTMLParser):
     def __init__(s): super().__init__(convert_charrefs=True); s.o=[]
     def handle_starttag(s,t,a):

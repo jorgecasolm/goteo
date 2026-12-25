@@ -79,7 +79,7 @@ for f in D['farmacos']:
         s10=norm(sec(fu['reg'],'10')); 
         if fu.get('rev'):
             mes,an=fu['rev'].split(' de '); M='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split().index(mes)+1
-            if an not in s10 or not (mes in s10 or re.search(rf'\b0?{M}/',s10)): err.append(f"{i}: fecha {fu['nom']}: {fu['rev']} / {s10[:60]!r}")
+            if an not in s10 or not (mes in s10 or re.search(rf'\b0?{M}[/.]',s10)): err.append(f"{i}: fecha {fu['nom']}: {fu['rev']} / {s10[:60]!r}")
     for t in f.get('tablas',[]):
         if any(len(r)!=len(t['c']) for r in t['r']): err.append(f"{i}: tabla descuadrada {t['t']}")
 for p in D['pares']:
@@ -97,10 +97,12 @@ for a,_,b,_,su in R['ic']:
 for q,v in vis.items():
     if len(q)!=2 or len(v)!=1 or any(x not in ids or x not in R['conc'] for x in q): err.append(f'rev {sorted(q)} {v}')
 cuenta={k:sum(v==[k] for v in vis.values()) for k in ('c','g','i','ic')}
-if cuenta!={'c':197,'g':48,'i':58,'ic':17}: err.append(f'rev: totales {cuenta}')
+if cuenta!={'c':244,'g':55,'i':67,'ic':27}: err.append(f'rev: totales {cuenta}')
 for p in D['pares']:
     v=vis.get(frozenset((p['a'],p['b'])))
-    if v and p['v']!='duda' and p['v']!={'c':'si','i':'no'}.get(v[0]): err.append(f"rev contradice a la ficha: {p['a']}+{p['b']}")
+    choca=v and p['v']!={'c':'si','i':'no'}.get(v[0])   # manda la ficha, pero hay que decir que la revisión opina otra cosa
+    if choca and (p['v'] not in ('si','no') or 'manda la ficha' not in p['d']): err.append(f"no avisa de que la revisión dice otra cosa: {p['a']}+{p['b']}")
+    if 'manda la ficha' in p['d'] and not choca: err.append(f"dice que la revisión no coincide, y sí: {p['a']}+{p['b']}")
 # ---- tablas mL/h recalculadas
 n=lambda s:float(re.search(r'\d[\d.]*(?:,\d+)?',s)[0].replace('.','').replace(',','.'))
 F={f['id']:f for f in D['farmacos']}
@@ -141,6 +143,8 @@ for a,b,w in zip(F['acetilcisteina']['tablas'][0]['r'],F['acetilcisteina']['tabl
     for x,v,mgkg,suero,h in zip(a[1:],b[1:],(150,50,100),(200,500,1000),(1,4,16)):
         if abs(w*mgkg/200-n(x))>1: err.append(f'acetilcisteina {a[0]}: {x} mL, sale {w*mgkg/200}')
         if abs((suero+n(x))/h-n(v))>1: err.append(f'acetilcisteina {a[0]}: {v} mL/h, sale {(suero+n(x))/h}')
+filas('fenilefrina',0,lambda d:d*.6,lambda d:d*3); peso('isoprenalina',0,minu(4)); filas('verapamilo',0,lambda d:d/2.5,lambda d:d/5,lambda d:d/7.5)
+filas('somatostatina',0,lambda v:v/12,lambda v:v/24); filas('argatroban',0,lambda p:round(p*.12),lambda p:p*.03)
 print('ERRORES',len(err)); print(*err,sep='\n')
 print('\nCIFRAS QUE NO ESTÁN EN LA SECCIÓN CITADA (cálculos o por revisar)',len(avi))
 for a in avi: print('-',a[0],'|',a[1],'|',a[2],'|',a[3])

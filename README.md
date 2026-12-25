@@ -19,7 +19,7 @@ Las notas se guardan solo en el móvil. No escribas datos de pacientes.
 
 De las fichas técnicas publicadas en [CIMA](https://cima.aemps.es) (AEMPS). Junto a cada dato clínico está la sección de la ficha. Si la ficha no dice algo, la app lo indica.
 
-«En Y» suma los datos de esta revisión: Castells Lao G, Rodríguez Reyes M, Roura Turet J, Prat Dot M, Soy Muner D, López Cabezas C. Compatibilidad de los fármacos administrados en «Y» en las unidades de cuidados intensivos: revisión sistemática. Med Intensiva. 2020;44(2):80-87. [doi:10.1016/j.medin.2018.08.004](https://doi.org/10.1016/j.medin.2018.08.004). Si contradice a una ficha técnica, la app lo marca como dato contradictorio.
+«En Y» suma los datos de esta revisión: Castells Lao G, Rodríguez Reyes M, Roura Turet J, Prat Dot M, Soy Muner D, López Cabezas C. Compatibilidad de los fármacos administrados en «Y» en las unidades de cuidados intensivos: revisión sistemática. Med Intensiva. 2020;44(2):80-87. [doi:10.1016/j.medin.2018.08.004](https://doi.org/10.1016/j.medin.2018.08.004). Si no coincide con una ficha técnica, manda la ficha y la app lo indica.
 
 ## Cambiar los datos
 
