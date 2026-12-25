@@ -82,7 +82,23 @@ for f in D['farmacos']:
         if any(len(r)!=len(t['c']) for r in t['r']): err.append(f"{i}: tabla descuadrada {t['t']}")
 for p in D['pares']:
     if p['a'] not in ids or p['b'] not in ids: err.append(f'par {p}')
+    if p['s']==D['rev']['s']: err.append(f'par con la revisión como fuente {p}'); continue
     m=re.search(r'reg\. (\w+)\), FT ([\d.]+)',D['fuentesY'][p['s']]); rev.append(('PAR',p['a']+'+'+p['b']+' '+p['v'],p['d']+' '+p.get('cond',''),m[0],mejor(sec(m[1],m[2]),' '.join((p['a'],p['b'],p['d'])))))
+# ---- revisión del Hospital Clínic: parejas únicas, con concentración, y sin chocar con las fichas sin avisar
+R=D['rev']; vis={}
+for k in 'cgi':
+    for a,bs in R[k].items():
+        for b in bs.split(): vis.setdefault(frozenset((a,b)),[]).append(k)
+for a,_,b,_,su in R['ic']:
+    vis.setdefault(frozenset((a,b)),[]).append('ic')
+    if su not in ('','g','f'): err.append(f'rev suero {a}+{b}')
+for q,v in vis.items():
+    if len(q)!=2 or len(v)!=1 or any(x not in ids or x not in R['conc'] for x in q): err.append(f'rev {sorted(q)} {v}')
+cuenta={k:sum(v==[k] for v in vis.values()) for k in ('c','g','i','ic')}
+if cuenta!={'c':115,'g':36,'i':41,'ic':11}: err.append(f'rev: totales {cuenta}')
+for p in D['pares']:
+    v=vis.get(frozenset((p['a'],p['b'])))
+    if v and p['v']!='duda' and p['v']!={'c':'si','i':'no'}.get(v[0]): err.append(f"rev contradice a la ficha: {p['a']}+{p['b']}")
 # ---- tablas mL/h recalculadas
 n=lambda s:float(re.search(r'\d[\d.]*(?:,\d+)?',s)[0].replace('.','').replace(',','.'))
 F={f['id']:f for f in D['farmacos']}

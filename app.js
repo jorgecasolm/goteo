@@ -79,12 +79,30 @@ function ficha(f) {
 
 /* ---------- compatibilidad en Y ---------- */
 let ya = '', yb = '';
-const VER = {no: ['✕', 'Incompatibles'], si: ['✓', 'Compatibles en Y'], duda: ['!', 'Datos contradictorios']};
+const VER = {no: ['✕', 'Incompatibles'], si: ['✓', 'Compatibles en Y'], con: ['!', 'Solo con condiciones'], duda: ['?', 'Datos contradictorios']};
+const rot = p => `${VER[p.v][0]} ${p.e || VER[p.v][1]}`;
 const clave = (a, b) => [a, b].sort().join('|');
-const PARES = Object.fromEntries(D.pares.map(p => [clave(p.a, p.b), p]));
-/* los fármacos de vía exclusiva (y.solo) son incompatibles con cualquiera */
+const PARES = {};
+/* Primero, la revisión del Hospital Clínic (D.rev). Si la ficha técnica pide vía exclusiva (y.solo), lo compatible pasa a dato contradictorio. */
+const min = s => s[0].toLowerCase() + s.slice(1), REV = 'La revisión del Hospital Clínic los da ';
+const SUERO = {g: 'suero glucosado', f: 'suero fisiológico'};
+function anota(a, b, v, ca, cb, su) {
+  const solos = [a, b].map(i => porId[i]).filter(f => f.y?.solo).map(f => min(f.n)), en = su ? ` solo en ${SUERO[su]}` : '';
+  const p = PARES[clave(a, b)] = {a, b, v, s: D.rev.s};
+  if (v === 'no') { p.d = REV + 'incompatibles en Y.'; return; }
+  p.cond = `${porId[a].n} ${ca} y ${min(porId[b].n)} ${cb}${su ? `, en ${SUERO[su]}` : ''}.`;
+  if (solos.length) { p.v = 'duda'; p.d = `${REV}compatibles${en}, pero la ficha técnica de ${solos.join(' y la de ')} pide una vía exclusiva. Manda la ficha: usa otra luz, salvo que tu unidad tenga un protocolo.`; }
+  else if (v === 'ic') { p.v = 'con'; p.e = 'Según concentración'; p.d = `${REV}compatibles${en} y hasta las concentraciones de abajo. Si alguno va más concentrado, usa otra luz.`; }
+  else if (su) { p.v = 'con'; p.e = 'Solo en ' + SUERO[su]; p.d = `${REV}compatibles en Y${en}.`; }
+  else p.d = REV + 'compatibles en Y.';
+}
+for (const [k, v, su] of [['c', 'si'], ['g', 'si', 'g'], ['i', 'no']]) for (const [a, bs] of Object.entries(D.rev[k])) for (const b of bs.split(' ')) anota(a, b, v, D.rev.conc[a], D.rev.conc[b], su);
+for (const [a, ca, b, cb, su] of D.rev.ic) anota(a, b, 'ic', ca, cb, su);
+/* Después, las fichas técnicas, que mandan. Si la revisión recoge la misma pareja, se cita también. */
+for (const p of D.pares) { const k = clave(p.a, p.b), r = PARES[k]; PARES[k] = {...p, cond: p.cond || (p.v === 'si' && r?.cond), rev: !!r}; }
+/* sin pareja anotada, los fármacos de vía exclusiva (y.solo) son incompatibles con cualquiera */
 const citaY = f => { const o = (f.fuente.otras || []).find(o => f.y.ft.startsWith(o.k)); return `${(o || f.fuente).nom} (reg. ${(o || f.fuente).reg}), FT ${o ? f.y.ft.slice(o.k.length).trim() : f.y.ft}`; };
-const par = (a, b) => { const s = [a, b].map(i => porId[i]).find(f => f.y?.solo); return s ? {a, b, v: 'no', solo: s, d: `${s.n} necesita una vía exclusiva. ${s.y.t}`, s: citaY(s)} : PARES[clave(a, b)]; };
+const par = (a, b) => { const p = PARES[clave(a, b)], s = [a, b].map(i => porId[i]).find(f => f.y?.solo); return p || (s && {a, b, v: 'no', solo: s, d: `${s.n} necesita una vía exclusiva. ${s.y.t}`, s: citaY(s)}); };
 function resY() {
   if (!ya && !yb) return `<div class="res"><p>Elige los dos fármacos que quieres pasar por la misma vía.</p></div>`;
   if (ya && yb) {
@@ -92,22 +110,22 @@ function resY() {
     const p = par(ya, yb), a = porId[ya], b = porId[yb];
     const avisos = [a, b].filter(f => f.y && p?.solo !== f).map(f => `<p><b>${esc(f.n)}:</b> ${esc(f.y.t)}${ft(f.y.ft)}</p>`).join('');
     if (!p) return `<div class="res"><h2>Sin datos</h2><p>No hay información de ${esc(a.n)} con ${esc(b.n)} en las fuentes consultadas. Trátalos como incompatibles: usa otra luz o pregunta a farmacia.</p>${avisos}</div>`;
-    return `<div class="res ${p.v}"><h2>${VER[p.v].join(' ')}</h2><p>${esc(p.d)}</p>${p.cond ? `<p><b>Condiciones del estudio:</b> ${esc(p.cond)}</p>` : ''}${avisos}<p class="peq">Fuente: ${esc(D.fuentesY[p.s] || p.s)}</p></div>`;
+    return `<div class="res ${p.v}"><h2>${rot(p)}</h2><p>${esc(p.d)}</p>${p.cond ? `<p><b>Condiciones del estudio:</b> ${esc(p.cond)}</p>` : ''}${avisos}<p class="peq">Fuente: ${esc(D.fuentesY[p.s] || p.s)}${p.rev ? `. También: ${esc(D.fuentesY[D.rev.s])}` : ''}.</p></div>`;
   }
   const id = ya || yb, f = porId[id];
   const con = F.filter(o => o.id !== id).map(o => ({p: par(id, o.id), o})).filter(x => x.p);
-  const orden = {no: 0, duda: 1, si: 2};
+  const orden = {no: 0, duda: 1, con: 2, si: 3};
   con.sort((x, y) => orden[x.p.v] - orden[y.p.v] || x.o.n.localeCompare(y.o.n));
-  return `${f.y ? `<div class="res"><p><b>${esc(f.n)}:</b> ${esc(f.y.t)}${ft(f.y.ft)}</p></div>` : ''}<h2>${esc(f.n)} con…</h2>${con.map(({p, o}) => `<button class="par ${o.color}" data-o="${o.id}"><i></i><span>${esc(o.n)}</span><em class="${p.v}">${VER[p.v].join(' ')}</em></button>`).join('')}${con.length < F.length - 1 ? '<p class="soft peq" style="border-top:1px solid var(--line);padding-top:12px">Con los demás fármacos de la app no hay datos: trátalos como incompatibles.</p>' : ''}`;
+  return `${f.y ? `<div class="res"><p><b>${esc(f.n)}:</b> ${esc(f.y.t)}${ft(f.y.ft)}</p></div>` : ''}<h2>${esc(f.n)} con…</h2>${con.map(({p, o}) => `<button class="par ${o.color}" data-o="${o.id}"><i></i><span>${esc(o.n)}</span><em class="${p.v}">${rot(p)}</em></button>`).join('')}${con.length < F.length - 1 ? '<p class="soft peq" style="border-top:1px solid var(--line);padding-top:12px">Con los demás fármacos de la app no hay datos: trátalos como incompatibles.</p>' : ''}`;
 }
 function enY() {
   const sel = (id, val, l) => `<label for="${id}">${l}<span class="sel ${val ? porId[val].color : 'blanco'}"><select id="${id}"><option value="">Elegir</option>${F.slice().sort((a, b) => a.n.localeCompare(b.n)).map(f => `<option value="${f.id}"${f.id === val ? ' selected' : ''}>${esc(f.corto || f.n)}</option>`).join('')}</select><svg viewBox="0 0 14 14" fill="none" stroke="#101317" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4.5l5 5 5-5"/></svg></span></label>`;
   const c = id => id ? `var(--${porId[id].color === 'blanco' ? 'soft' : porId[id].color})` : 'var(--line)';
-  const p = ya && yb && ya !== yb ? par(ya, yb) : null, fin = p ? {no: 'var(--mal)', si: 'var(--bien)', duda: 'var(--ojo)'}[p.v] : 'var(--line)';
+  const p = ya && yb && ya !== yb ? par(ya, yb) : null, fin = p ? {no: 'var(--mal)', si: 'var(--bien)', con: 'var(--ojo)', duda: 'var(--ojo)'}[p.v] : 'var(--line)';
   v.innerHTML = `<h1>¿Van juntos en Y?</h1><div class="ye">${sel('ya', ya, 'Por una rama')}${sel('yb', yb, 'Por la otra')}</div>
   <svg class="tubo" viewBox="0 0 360 92" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-width="9"><path vector-effect="non-scaling-stroke" d="M88 0v14c0 26 92 20 92 48" stroke="${c(ya)}"/><path vector-effect="non-scaling-stroke" d="M272 0v14c0 26-92 20-92 48" stroke="${c(yb)}"/><path vector-effect="non-scaling-stroke" d="M180 58v34" stroke="${fin}" stroke-width="13"/></svg>
   <div id="ry" aria-live="polite">${resY()}</div>
-  <h2>Antes de conectar</h2><p>«Compatible en Y» vale solo para las concentraciones y sueros que se probaron. No significa que se puedan mezclar en la misma bolsa o jeringa.</p><p>No pongas bolos por la vía de un vasoactivo: empujas de golpe lo que queda en el sistema.</p>`;
+  <h2>Antes de conectar</h2><p>«Compatible en Y» vale solo para las concentraciones y sueros que se probaron. No significa que se puedan mezclar en la misma bolsa o jeringa.</p><p>Los estudios probaron los fármacos de dos en dos y a partes iguales. Con un tercero en la misma vía, el dato ya no sirve.</p><p>No pongas bolos por la vía de un vasoactivo: empujas de golpe lo que queda en el sistema.</p>`;
   $('#ya').onchange = e => { ya = e.target.value; enY(); };
   $('#yb').onchange = e => { yb = e.target.value; enY(); };
   v.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { if (ya) yb = b.dataset.o; else ya = b.dataset.o; enY(); scrollTo(0, 0); });
